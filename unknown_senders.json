@@ -1,16 +1,16 @@
 {
   "\"Cameron Peters, Vox\" <newsletter@vox.com>": {
-    "count": 51,
+    "count": 50,
     "subjects": [
-      "The interview Trump doesn't want you to see",
       "Strategies to read more before you log off",
       "Everyone but Trump is worried about AI",
       "Did Trump kill the Kennedy Center?",
-      "Trump's failed Fed takeover"
+      "Trump's failed Fed takeover",
+      "Trump puts himself on the ballot"
     ]
   },
   "Decoded by POLITICO <decodedbypolitico@email.politico.com>": {
-    "count": 40,
+    "count": 41,
     "subjects": [
       "Sam Altman, Decoded",
       "AI\u2019s biggest advocates think they have lost an ally",
@@ -50,9 +50,8 @@
     ]
   },
   "AI+ Government <ai.plus.gov@axios.com>": {
-    "count": 3,
+    "count": 2,
     "subjects": [
-      "\u26a0\ufe0f AI alarm bells",
       "\ud83d\udc40 Policing the labs",
       "\ud83e\udd16 AI arms control"
     ]
