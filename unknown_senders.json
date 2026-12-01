@@ -2,11 +2,11 @@
   "\"Cameron Peters, Vox\" <newsletter@vox.com>": {
     "count": 50,
     "subjects": [
-      "Strategies to read more before you log off",
       "Everyone but Trump is worried about AI",
       "Did Trump kill the Kennedy Center?",
       "Trump's failed Fed takeover",
-      "Trump puts himself on the ballot"
+      "Trump puts himself on the ballot",
+      "Trump's new press ban"
     ]
   },
   "Decoded by POLITICO <decodedbypolitico@email.politico.com>": {
@@ -20,7 +20,7 @@
     ]
   },
   "DeviantArt <noreply@deviantart.com>": {
-    "count": 12,
+    "count": 13,
     "subjects": [
       "Your profile is almost complete!",
       "September's looking good on you \ud83c\udf42",
@@ -29,24 +29,24 @@
       "Your October Halloween Hub is here"
     ]
   },
-  "POLITICO Live  <events@live.politico.com>": {
-    "count": 6,
-    "subjects": [
-      "REGISTER TODAY | POLITICO's Decoded Summit \u2013\u00a0Washington, D.C.",
-      "Watch Now | POLITICO's Decoded Summit \u2013\u00a0Washington, D.C.",
-      "Key moments from POLITICO's Decoded Summit \u2013\u00a0Washington, D.C. \u2b07\ufe0f",
-      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1",
-      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1"
-    ]
-  },
   "Vox <contribute@vox.com>": {
-    "count": 6,
+    "count": 7,
     "subjects": [
       "The real Project 2029",
       "Download the new Vox app!",
       "A massive blue wave just hit America",
       "Whose fault is Republicans' cataclysmic defeat?",
       "Don\u2019t wait for Black Friday: Vox is half off"
+    ]
+  },
+  "POLITICO Live  <events@live.politico.com>": {
+    "count": 6,
+    "subjects": [
+      "Watch Now | POLITICO's Decoded Summit \u2013\u00a0Washington, D.C.",
+      "Key moments from POLITICO's Decoded Summit \u2013\u00a0Washington, D.C. \u2b07\ufe0f",
+      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1",
+      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1",
+      "REGISTER NOW | POLITICO's Decoded Summit: San Francisco"
     ]
   },
   "AI+ Government <ai.plus.gov@axios.com>": {
