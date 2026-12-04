@@ -2,15 +2,15 @@
   "\"Cameron Peters, Vox\" <newsletter@vox.com>": {
     "count": 49,
     "subjects": [
-      "Trump puts himself on the ballot",
       "Trump's new press ban",
       "Trump's new arch plan: snipers and drones",
       "Trump gets a Greenland deal",
-      "Good news about Alzheimer's before you log off"
+      "Good news about Alzheimer's before you log off",
+      "Trump's short-lived press ban"
     ]
   },
   "Decoded by POLITICO <decodedbypolitico@email.politico.com>": {
-    "count": 44,
+    "count": 45,
     "subjects": [
       "Sam Altman, Decoded",
       "AI\u2019s biggest advocates think they have lost an ally",
@@ -29,16 +29,6 @@
       "Your October Halloween Hub is here"
     ]
   },
-  "POLITICO Live  <events@live.politico.com>": {
-    "count": 8,
-    "subjects": [
-      "Key moments from POLITICO's Decoded Summit \u2013\u00a0Washington, D.C. \u2b07\ufe0f",
-      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1",
-      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1",
-      "REGISTER NOW | POLITICO's Decoded Summit: San Francisco",
-      "Last Chance to Register | POLITICO\u2019s Decoded Summit is tomorrow"
-    ]
-  },
   "Vox <contribute@vox.com>": {
     "count": 8,
     "subjects": [
@@ -49,11 +39,14 @@
       "Don\u2019t wait for Black Friday: Vox is half off"
     ]
   },
-  "AI+ Government <ai.plus.gov@axios.com>": {
-    "count": 2,
+  "POLITICO Live  <events@live.politico.com>": {
+    "count": 7,
     "subjects": [
-      "\ud83d\udc40 Policing the labs",
-      "\ud83e\udd16 AI arms control"
+      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1",
+      "REGISTER TODAY | POLITICO's Decoded Summit: San Francisco on Dec. 1",
+      "REGISTER NOW | POLITICO's Decoded Summit: San Francisco",
+      "Last Chance to Register | POLITICO\u2019s Decoded Summit is tomorrow",
+      "Watch Live | POLITICO\u2019s Decoded Summit: Sam Francisco"
     ]
   },
   "Google <no-reply@accounts.google.com>": {
@@ -66,6 +59,12 @@
     "count": 1,
     "subjects": [
       "You shared some Google Account data with DeviantArt"
+    ]
+  },
+  "AI+ Government <ai.plus.gov@axios.com>": {
+    "count": 1,
+    "subjects": [
+      "\ud83e\udd16 AI arms control"
     ]
   },
   "\"Andrew Prokop, Vox\" <newsletter@vox.com>": {
