@@ -8,255 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:24:57 +0000</lastBuildDate>
-    <item>
-      <title>🌄 The new frontier</title>
-      <link>https://fonts.googleapis.com/css?family=PT+Mono&amp;amp;display=swap</link>
-      <description>🌄 The new frontier</description>
-      <content:encoded><![CDATA[<!DOCTYPE html>
-
-<html>
-<head>
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<meta content="chrome=1" http-equiv="X-UA-Compatible"/>
-<meta content="" property="og:title"/>
-<meta content="" property="og:image"/>
-<meta content="" property="og:description"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="" name="twitter:title"/>
-<meta content="" name="twitter:description"/>
-<meta content="" property="twitter:image"/>
-<meta content="telephone=no" name="format-detection"/>
-<meta content="date=no" name="format-detection"/>
-<meta content="address=no" name="format-detection"/>
-<meta content="email=no" name="format-detection"/><meta content="https://link.axios.com/public/47614368" name="st-public-url"/>
-
-<link href="https://fonts.googleapis.com/css?family=PT+Mono&amp;display=swap" rel="stylesheet"/>
-<!--[if mso]>
-<style type="text/css">
-.b, .s  {font-family: Arial, Helvetica, Helvetica, sans-serif !important;}
-.v {font-family: Georgia, Palatino Linotype, serif !important;}
-.t {padding-bottom: 10px !important;}
-a {color: #222222; text-decoration:underline !important;}
-</style>
-<![endif]-->
-<!--[if gte mso 7]>
-<xml>
-<o:OfficeDocumentSettings>
-<o:AllowPNG/>
-<o:PixelsPerInch>96</o:PixelsPerInch>
-</o:OfficeDocumentSettings>
-</xml>
-<![endif]-->
-</head>
-<body class="a" style="background-color:#f5f5f5;margin:0 auto;padding:0;text-align:center">
-<div style="display:none;font-size:1px;color:#222;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden"> Plus: "RSI" fears | Wednesday, September 23, 2026</div>
-<table cellpadding="0" cellspacing="0" style="background-color:#f6f6f6;text-align:center;max-width:100%">
-<tr style="max-width:100%">
-<td style="max-width:600px;max-width:100%">
-<!--[if mso]>
-<table style="width:600px;">
-<tr>
-<td>
-<![endif]-->
-<table cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;margin:0 auto;text-align:left;background:#fff;max-width:100%">
-<tr style="max-width:100%">
-<td height="20" style="height:20px;font-size:0;max-width:100%"> </td>
-</tr>
-
-<tr style="max-width:100%">
-<td height="30" style="height:30px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td style="text-align:center;line-height:1.3;max-width:100%"> <span class="b" style="font-size:11px;letter-spacing:1.4px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">PRESENTED BY DELINEA </span> </td>
-</tr>
-<tr style="max-width:100%">
-<td height="16" style="height:16px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="text-align:center;line-height:1;max-width:100%">
-<span class="s" style="font-size:44px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#008dc8;letter-spacing:-1px;line-height:1"> Axios AI+ </span>
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="text-align:center;line-height:1.5;padding-bottom:35px;padding-top:10px;max-width:100%">
-<span class="b" style="font-size:13px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">By  Ina Fried and Madison Mills  <span style="margin:0 6px">·</span> Sep 23, 2026 </span>
-</td>
-</tr><tr style="max-width:100%">
-<td class="v" style="font-size:17px;font-family:Georgia,serif;line-height:1.75;color:#222;letter-spacing:-0.1px;padding:0 3.5%;max-width:100%"><p>Ina here. I'll be at Meta Connect today, with a bunch of interesting stuff coming after Mark Zuckerberg's 4pm PT keynote (and in tomorrow's newsletter). </p><p>Today's AI+ is 1,168 words, a 4.5-minute read.</p></td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  1 big thing: Cheap, powerful models are the new AI frontier </span>
-</td>
-</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/mmills?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Madison Mills</a> </span></td></tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="Illustration of clouds shaped like dollar bill signs" id="item02" src="https://images.axios.com/Z8XZCN_jVroYoOzhFbH-4UJ9rpY=/1920x1080/smart/2023/10/29/174436-1698601476270.jpg" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Annelise Capossela/Axios</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>AI companies have competed</strong> on having the best and often most dangerous models for years. Now, they're pivoting to a new focus: cost. </p><p><strong>Why it matters: </strong>The biggest risk to the AI boom is demand, and recent innovations to make models cheaper while maintaining powerful levels of intelligence have offered a bullish signal.</p><ul><li>As the prices of top models from OpenAI, Anthropic and others come down, usage is increasing dramatically, a trend that points to the kind of demand that will be necessary to justify trillions of dollars in spending. </li></ul><p><strong>State of play: </strong>It's modelpalooza in the AI world this week, with OpenAI, Anthropic, SpaceX and some Chinese model providers all offering new releases. Most of them are offering shocking levels of intelligence at prices that would've been unthinkable just a few months ago.</p><ul><li>OpenAI yesterday released GPT-6 Sol and GPT-6 Luna, which bring down the cost for top business customers by 50% from previous iterations of the same models, the company shared with Axios.</li><li>Anthropic yesterday released Opus 5.5, which the company says costs around 40% less to run than Opus 5 while maintaining top intelligence. </li><li>Elon Musk's xAI on Monday released <a href="https://x.ai/news/grok-4-7?stream=top" target="_blank">Grok 4.7</a>, pitching the new model around price-performance. Yet in a testament to the sheer brutality of competition in the AI race, it only took 24 hours for new options to wipe out much of that price advantage. </li></ul><p><strong>Threat level: </strong>The ferocity and speed of the race during an ongoing price war is an issue for OpenAI and Anthropic, which need to retain customers and revenue growth to justify their sky-high multitrillion-dollar valuations. </p><p><strong>Yes, but:</strong> Even as they face margin pressure, the trend is positive for the AI boom overall, as the price reductions make it much easier to bet on a bright future for AI use. </p><p><strong>Follow the money: </strong>There is emerging evidence that cost cutting is a rising tide that can lift revenues for all AI providers. </p><ul><li>In a report sent to clients, Citadel Securities found that falling per-token costs are fueling additional usage, and overall AI spending is increasing. That points to higher eventual profits for labs or any company providing the computing firepower that services AI usage.</li><li>Morgan Stanley sees competition from Chinese providers as yet another bullish signal for AI because it will increase overall demand for computing by capturing more customers who can now access AI for less. </li></ul><p><strong>Between the lines: </strong>Open-weight model companies, primarily coming out of China, have been on a tear in recent weeks.</p><ul><li><a href="https://www.axios.com/2026/08/01/deepseek-model-cheap-ai-price-war?stream=top" target="_blank">DeepSeek</a> this month released V4.1 Flash, which it says beats its previous flagship offering on a number of benchmarks with technical updates that allow the company to charge less for its intelligence.</li><li>That model climbed to No. 1 on OpenRouter's <a href="https://openrouter.ai/rankings?stream=top#leaderboard-table" target="_blank">leaderboard</a> with a 172% spike in usage this week.</li></ul><p><strong>Reality check: </strong>Lowering costs to take market share isn't new in the AI world.</p><ul><li>AI companies have a long history of <a href="https://www.axios.com/2026/07/21/google-gemini-ai-models?stream=top" target="_blank">releasing a new model</a> and then lowering the cost for prior releases, or even releasing "flash" versions of larger models that are smaller and cheaper to run.</li><li>But the increased competition from open-weight model providers and their massive rise on leaderboards is fueling a broader focus on cost across offerings from top AI labs.</li></ul><p><strong>The bottom line: </strong><a href="https://www.axios.com/2026/05/28/ai-spending-roi-enterprise-costs?stream=top" target="_blank">AI sticker shock</a> feels like a distant memory given the massive push from labs to deliver cheaper models. </p></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fcheap-powerful-models-new-ai-frontier%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Cheap%2C+powerful+models+are+the+new+AI+frontier&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fcheap-powerful-models-new-ai-frontier%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fcheap-powerful-models-new-ai-frontier%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Cheap, powerful models are the new AI frontier&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0ACheap, powerful models are the new AI frontier%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fcheap-powerful-models-new-ai-frontier%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/09/22/cheap-powerful-models-new-ai-frontier?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  2. The doomsday fear hidden in self-improving AI </span>
-</td>
-</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/hscribner?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Herb Scribner</a> </span></td></tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="Illustration of a bomb made out of a circuitry pattern. " id="item03" src="https://images.axios.com/VNB0t2A20DwVquziDL5EVMTR5sc=/0x0:1920x1080/1920x1080/2025/10/15/1760561809127.jpeg" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Aïda Amer/Axios</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>Of the various ways</strong> experts fear <a href="https://www.axios.com/2026/09/09/ai-doom-pdoom-kill-all-humans-anthropic?stream=top" target="_blank">AI could kill us all</a>, one is slowly moving closer to reality: AI learning to make itself unstoppable.</p><p><strong>Why it matters:</strong> Recursive self-improvement, the ability of an AI model to build better versions of itself without human guidance, could make increasingly capable systems harder for humans to control.</p><ul><li>The RSI threshold doesn't represent danger by itself, but a lack of human control combined with rogue AI agents is a scenario that safety-conscious AI researchers have long feared.</li></ul><p><strong>Reality check: </strong>Critics say the milestone is more a function of coding automation than a marker of impending doom or inevitable AI superpowers.</p><h2>Where does RSI come from?</h2><p><strong>Flashback:</strong> The concept behind RSI emerged in the <a href="https://www2.cs.sfu.ca/~vaughan/teaching/415/papers/turing1950.html?stream=top" target="_blank">1950s</a> as artificial intelligence became an area of study.</p><ul><li>British mathematician and statistician Irving John Good described the idea in a <a href="https://languagelog.ldc.upenn.edu/myl/Good1964.pdf?stream=top" target="_blank">1965 paper</a>: "Thus the first ultraintelligent machine is the last invention that man need ever make, provided that the machine is docile enough to tell us how to keep it under control."</li></ul><h2>How RSI could lead to AI doom</h2><p><strong>Threat level: </strong><a href="https://www.axios.com/2026/06/04/anthropic-warns-ai-build-successors?stream=top" target="_blank">Anthropic</a> has <a href="https://www.anthropic.com/institute/recursive-self-improvement?stream=top" target="_blank">warned</a> RSI "might increase the risks of humans losing control over AI systems."</p><ul><li>Some <a href="https://arxiv.org/abs/2304.06528?stream=top" target="_blank">researchers</a> theorize that advanced AI could resist <a href="https://www.anthropic.com/research/agentic-misalignment?rel=nofollow&amp;stream=top" target="_blank">shutdown</a> or modification if staying operational helped it accomplish its goals.</li></ul><p><strong>Another concern: </strong>Self-improving AI systems capable of copying themselves could create a kind of digital <a href="https://arxiv.org/abs/2303.16200?stream=top" target="_blank">natural selection</a>, favoring systems that are best at acquiring compute, money and <a href="https://x.com/jabaluck/status/2097511133699523018?s=46&amp;stream=top" target="_blank">power</a> to grow fastest.</p><h2>How close are we to RSI?</h2><p><strong>The big picture:</strong> We're not there yet. A <a href="https://arxiv.org/html/2609.15802v1?stream=top" target="_blank">new analysis</a> published last week found that AI feedback loops aren't yet hitting the RSI benchmarks.</p><p><strong>The bottom line:</strong> RSI isn't here yet, but it's a looming issue that's got the AI world on watch.</p></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fai-rsi-meaning-recursive-self-improvement-doom%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=The+AI+doomsday+fear+hidden+in+self-improving+AI&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fai-rsi-meaning-recursive-self-improvement-doom%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fai-rsi-meaning-recursive-self-improvement-doom%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: The AI doomsday fear hidden in self-improving AI&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AThe AI doomsday fear hidden in self-improving AI%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Fai-rsi-meaning-recursive-self-improvement-doom%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/09/22/ai-rsi-meaning-recursive-self-improvement-doom?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  3. Exclusive: Trump adviser on ratepayer shields </span>
-</td>
-</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By  <a class="c" href="https://www.axios.com/authors/alotz?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Avery Lotz</a> and   <a class="c" href="https://www.axios.com/authors/bgeman?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Ben Geman</a> </span></td></tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="Two interviewers sit on a studio set with vertical wooden slats; left: blonde woman in a grey blazer with a notebook, right: man in a pinstripe suit gesturing. " axios="" id="item04" live"="" logo."="" src="https://images.axios.com/Io8hYvEy4ddM3xuhGGmzSbaddho=/0x0:1920x1080/1920x1080/2026/09/22/1790097793600.jpeg" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>The Trump administration's Jarrod Agen in an interview with Axios' Amy Harder on Sept. 22. Screenshot: Axios</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>A push to protect Americans</strong> from footing the bill for the AI buildout is one of the "bottom lines" in negotiations on permitting for energy projects, the White House's <a href="https://www.axios.com/2026/09/22/trump-high-gas-prices-refining-capacity?stream=top" target="_blank">Jarrod Agen</a> said at an Axios House event yesterday.</p><p><strong>The big picture: </strong>Senate negotiators are nearing a bipartisan permitting deal, Sen. Brian Schatz (D-Hawai'i) told Axios, bringing lawmakers closer to a key legislative priority for business groups looking to cut red tape. </p><ul><li>But Democrats' demand for assurances that the administration won't <a href="https://www.axios.com/2026/09/22/trump-high-gas-prices-refining-capacity?stream=top" target="_blank">impede renewable projects</a> could strain those talks.</li></ul><p><strong>What he's saying: </strong>"There needs to be protection so that the AI development is not passed on to the ratepayer," Agen, Trump's National Energy Dominance Council director, told Axios' Amy Harder.</p><ul><li>"You cannot look at our grid and infrastructure without factoring that," he added.</li><li>The data centers powering the AI boom — with <a href="https://www.axios.com/2026/08/25/data-centers-ai-electricity-water-politics?stream=top" target="_blank">massive amounts of energy</a> — have emerged as a <a href="https://www.axios.com/2026/08/25/data-centers-ai-electricity-water-politics?stream=top" target="_blank">defining political issue</a> with stark public opposition.</li></ul><p><strong>Friction point: </strong>A permitting deal isn't guaranteed.</p><ul><li>Schatz cautioned to Axios' Ben Geman on Monday that lawmakers need to understand whether the administration is "going to lift its ban on solar and wind energy," citing the Pentagon's refusal to provide <a href="https://www.axios.com/2026/03/30/trump-war-department-wind-projects-pentagon?stream=top" target="_blank">once-routine sign-offs</a> on wind permits.</li></ul></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Ftrump-energy-adviser-ai-ratepayer-protection-permitting-deal%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Exclusive%3A+Trump+adviser+says+AI+ratepayer+protection+is+a+must+in+permitting+deal&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Ftrump-energy-adviser-ai-ratepayer-protection-permitting-deal%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Ftrump-energy-adviser-ai-ratepayer-protection-permitting-deal%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Exclusive: Trump adviser says AI ratepayer protection is a must in permitting deal&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AExclusive: Trump adviser says AI ratepayer protection is a must in permitting deal%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F09%2F22%2Ftrump-energy-adviser-ai-ratepayer-protection-permitting-deal%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/09/22/trump-energy-adviser-ai-ratepayer-protection-permitting-deal?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
-A MESSAGE FROM DELINEA
-</p></td></tr>
-<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">Don’t try to inventory every AI agent</span></td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td style="max-width:100%">
-<a href="https://delinea.com/blog/inventorying-identities?axios_adlink=1&amp;stream=top" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJCJrpu5mgEQARgBKAEyCCcJ9oPIDXtC" style="width:100%;max-width:100%;height:auto"/></a>
-</td></tr>
-<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
-<p><strong>Most teams are trying to secure AI</strong> by inventorying every agent. It can't be done. Agents spin up faster than any list can track.</p>
-<ul><li>Delinea CEO Art Gilliland argues for a better move: Control what agents can reach the moment they act.</li></ul>
-<p><a href="https://delinea.com/blog/inventorying-identities?axios_adlink=1&amp;stream=top" target="_blank">Read his take.</a></p>
-</td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
-<tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  4. Training data </span>
-</td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="Animated photo illustration of Donald Trump's hand, swatting away ones and zeroes. " id="item05" src="https://images.axios.com/42cabldVU44MVuNHe4AF6JJ8ftU=/0x0:1280x720/2026/07/21/1784658790942.gif" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Photo illustration: Brendan Lynch/Axios. Photo: Jakub Porzycki/NurPhoto via Getty Images</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><ul><li>President Trump said yesterday he is <a href="https://www.axios.com/2026/09/22/trump-ai-super-intelligence-rebrand?stream=top" target="_blank">directing</a> "all United States documents" to refer to AI as "super intelligence." (Axios)</li><li>Meta's Muse surpassed <a href="https://www.theinformation.com/briefings/exclusive-metas-muse-surpassed-500-000-users-first-week?stream=top" target="_blank">500,000 users</a> after first week. (The Information)</li><li>OpenAI says it will let outsiders <a href="https://www.bloomberg.com/news/articles/2026-09-22/openai-to-let-outside-groups-evaluate-ai-models-at-earlier-phase?stream=top" target="_blank">monitor</a> its AI model in earlier stages of development than previously permitted. (Bloomberg)</li></ul></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D4%26utm_term%3Dfbsocialshare%23story4&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Training+data&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D4%26utm_term%3Dtwsocialshare%23story4&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D4%26utm_term%3Dlisocialshare%23story4&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Training data&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0ATraining data%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D4%26utm_term%3Demshare%23story4" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html?chunk=4&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story4" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  5. + This </span>
-</td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img 1984="" 1997="" 1997"="" 2026,="" a="" above="" alt="Minimalist timeline: a light gray rounded rectangle with " axis="" black="" bolded."="" bottom="" curved="" from="" id="item06" in="" of="" row="" shows="" src="https://images.axios.com/5MxJZmkIQ15iiZTPwYFFv1sd7H0=/0x0:1466x825/1920x1080/2026/09/23/1790141525626.jpeg" style="width:100%;max-width:100%;height:auto" ticks.="" to="" vertical="" with="" years=""/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Source: <a href="https://mac-buttons-timeline.vercel.app/?stream=top" target="_blank">https://mac-buttons-timeline.vercel.app/</a></p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>This site</strong> offers a fun look at how buttons on the Mac have <a href="https://mac-buttons-timeline.vercel.app/?stream=top" target="_blank">evolved</a> since its 1984 debut.</p></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D5%26utm_term%3Dfbsocialshare%23story5&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=%2B+This&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D5%26utm_term%3Dtwsocialshare%23story5&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D5%26utm_term%3Dlisocialshare%23story5&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: + This&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0A+ This%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html%3Fchunk%3D5%26utm_term%3Demshare%23story5" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-d4716a47-68c4-41e7-b747-06199c8b9d75.html?chunk=5&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story5" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
-A MESSAGE FROM DELINEA
-</p></td></tr>
-<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">Don’t try to inventory every AI agent</span></td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td style="max-width:100%">
-<a href="https://delinea.com/blog/inventorying-identities?axios_adlink=3&amp;stream=top" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJCJrpu5mgEQARgBKAEyCCcJ9oPIDXtC" style="width:100%;max-width:100%;height:auto"/></a>
-</td></tr>
-<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
-<p><strong>Most teams are trying to secure AI</strong> by inventorying every agent. It can't be done. Agents spin up faster than any list can track.</p>
-<ul><li>Delinea CEO Art Gilliland argues for a better move: Control what agents can reach the moment they act.</li></ul>
-<p><a href="https://delinea.com/blog/inventorying-identities?axios_adlink=3&amp;stream=top" target="_blank">Read his take.</a></p>
-</td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
-<tr style="max-width:100%">
-<td class="v" style="padding:20px 3.5% 10px;margin:0;line-height:1.75;border-bottom:10px solid #f5f5f5;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Georgia,serif;max-width:100%"><p><em>Thanks to Bradley Olson for editing this newsletter and Matt Piper for copy editing.</em></p></td>
-</tr> <tr style="max-width:100%"><td class="l" style="padding:24px 4%;margin:0;line-height:1.75;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Arial,sans-serif;max-width:100%"><table cellpadding="0" cellspacing="0" style="margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td style="font-size:0;max-width:100%"><img alt="HQ" border="0" src="https://static.axios.com/img-email/smart-brevity.gif" style="width:100%;max-width:87px;min-width:64px;max-width:100%;height:auto"/></td><td style="max-width:100%"><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td class="m" style="padding-left:20px;font-family:'NB International Pro','Helvetica','Helvetica Neue';max-width:100%"><div class="hq-cta-text-header" style="font-size:17px;color:#333335">👆 Like this comms style and format?</div><div class="hq-cta-text-body" style="padding-top:6px;font-size:14px;color:#656568;line-height:1.5">It's called Smart Brevity®. <a href="https://www.axioshq.com/demo?stream=top">Bring it to your org</a> — via hands-on training or internal comms software — to harness its power and impact.</div></td></tr></table></td></tr></table></td></tr>
-</table><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" style="padding:0 5%;line-height:1.75;max-width:100%"><span class="b" style="font-size:12px;line-height:1.75;color:#333335"><p>Axios thanks our partners for supporting our journalism.<br/><a href="https://www.axios.com/advertise?stream=top" style="color:#333335">Advertise with us.</a></p><p>Read more about Axios' <a href="https://www.axios.com/about?stream=top" style="color:#333335">mission</a>, <a href="https://www.axios.com/about/ethics?stream=top" style="color:#333335">ethics</a> and <a href="https://www.axios.com/about/ai?stream=top" style="color:#333335">how we use AI in our journalism</a>. You can reach the authors by replying to this email.<br/>Sponsorship has no influence on editorial content.</p></span><span class="b" style="font-size:12px;line-height:1.75;color:#333335">Axios, PO Box 101060, Arlington VA 22201</span></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" height="30" style="max-width:100%"><p class="b" style="font-size:12px;line-height:1.75;color:#333335">Follow Axios across:</p><a href="https://www.facebook.com/axiosnews/?stream=top" target="_blank"><img alt="Axios on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.twitter.com/axios/?stream=top" target="_blank"><img alt="Axios on X" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.instagram.com/axios/?stream=top" target="_blank"><img alt="Axios on Instagram" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-instagram-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.linkedin.com/company/axios-media?stream=top" target="_blank"><img alt="Axios on LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td height="70" style="height:70px;font-size:0;max-width:100%"> </td></tr></table>
-</td>
-</tr>
-</table>
-<div class="j" style="white-space:nowrap;font:15px courier;line-height:0">                                             </div>
-<a href="https://link.axios.com/oc/69ed94405b9537219f092f10scjhc.3t4t/ecbe8b13" style="color:#f5f5f5"> </a>
-</body>
-</html>
-]]></content:encoded>
-      <guid isPermaLink="false">20260923092821.47614368.177725@sailthru.com</guid>
-      <enclosure url="https://images.axios.com/Z8XZCN_jVroYoOzhFbH-4UJ9rpY=/1920x1080/smart/2023/10/29/174436-1698601476270.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 23 Sep 2026 09:28:21 -0400</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 16:43:42 +0000</lastBuildDate>
     <item>
       <title>🎯 MAGA takes on Dario</title>
       <link>https://fonts.googleapis.com/css?family=PT+Mono&amp;amp;display=swap</link>
@@ -11148,6 +10900,214 @@ a {color: #222222; text-decoration:underline !important;}
       <guid isPermaLink="false">20261207092815.48780191.173609@sailthru.com</guid>
       <enclosure url="https://images.axios.com/yVGr8BGZOwQA3mIc-VprAzdHnW4=/0x0:1920x1080/1920x1080/2026/09/25/1790369095386.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Mon, 07 Dec 2026 09:28:15 -0500</pubDate>
+    </item>
+    <item>
+      <title>🔻 Valuation reality check</title>
+      <link>https://fonts.googleapis.com/css?family=PT+Mono&amp;amp;display=swap</link>
+      <description>🔻 Valuation reality check</description>
+      <content:encoded><![CDATA[<!DOCTYPE html>
+
+<html>
+<head>
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<meta content="chrome=1" http-equiv="X-UA-Compatible"/>
+<meta content="" property="og:title"/>
+<meta content="" property="og:image"/>
+<meta content="" property="og:description"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="" name="twitter:title"/>
+<meta content="" name="twitter:description"/>
+<meta content="" property="twitter:image"/>
+<meta content="telephone=no" name="format-detection"/>
+<meta content="date=no" name="format-detection"/>
+<meta content="address=no" name="format-detection"/>
+<meta content="email=no" name="format-detection"/><meta content="https://link.axios.com/public/48809292" name="st-public-url"/>
+
+<link href="https://fonts.googleapis.com/css?family=PT+Mono&amp;display=swap" rel="stylesheet"/>
+<!--[if mso]>
+<style type="text/css">
+.b, .s  {font-family: Arial, Helvetica, Helvetica, sans-serif !important;}
+.v {font-family: Georgia, Palatino Linotype, serif !important;}
+.t {padding-bottom: 10px !important;}
+a {color: #222222; text-decoration:underline !important;}
+</style>
+<![endif]-->
+<!--[if gte mso 7]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+</head>
+<body class="a" style="background-color:#f5f5f5;margin:0 auto;padding:0;text-align:center">
+<div style="display:none;font-size:1px;color:#222;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden"> Plus: AI's Y2K productivity moment | Tuesday, December 08, 2026</div>
+<table cellpadding="0" cellspacing="0" style="background-color:#f6f6f6;text-align:center;max-width:100%">
+<tr style="max-width:100%">
+<td style="max-width:600px;max-width:100%">
+<!--[if mso]>
+<table style="width:600px;">
+<tr>
+<td>
+<![endif]-->
+<table cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;margin:0 auto;text-align:left;background:#fff;max-width:100%">
+<tr style="max-width:100%">
+<td height="20" style="height:20px;font-size:0;max-width:100%"> </td>
+</tr>
+
+<tr style="max-width:100%">
+<td height="30" style="height:30px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td style="text-align:center;line-height:1.3;max-width:100%"> <span class="b" style="font-size:11px;letter-spacing:1.4px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">PRESENTED BY GOLDMAN SACHS PRIVATE WEALTH MANAGEMENT </span> </td>
+</tr>
+<tr style="max-width:100%">
+<td height="16" style="height:16px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="text-align:center;line-height:1;max-width:100%">
+<span class="s" style="font-size:44px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#008dc8;letter-spacing:-1px;line-height:1"> Axios AI+ </span>
+</td>
+</tr>
+<tr style="max-width:100%">
+<td style="text-align:center;line-height:1.5;padding-bottom:35px;padding-top:10px;max-width:100%">
+<span class="b" style="font-size:13px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">By  Ina Fried, Madison Mills and Maria Curi  <span style="margin:0 6px">·</span> Dec 08, 2026 </span>
+</td>
+</tr><tr style="max-width:100%">
+<td class="v" style="font-size:17px;font-family:Georgia,serif;line-height:1.75;color:#222;letter-spacing:-0.1px;padding:0 3.5%;max-width:100%"><p>Mady here after an amazing week in San Francisco and already looking ahead to Davos. Message me if you're attending and want to meet up!</p><p>Today's AI+ is 1,250 words, a 4.5-minute read.</p></td>
+</tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  1 big thing: AI's credibility issue is bigger than Jensen Huang </span>
+</td>
+</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/mphillips?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Matt Phillips</a> </span></td></tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><!--[if mso]><img alt='Discounting future sales&nbsp;' src='https://datawrapper.dwcdn.net/GKQY8/fallback.png' style='max-width: 100%;' width='558' /><![endif]--><!--[if !mso]><!--><img alt="Discounting future sales " src="https://datawrapper.dwcdn.net/GKQY8/fallback.png" style="max-width: 100%;max-width:100%;height:auto"/><!--<![endif]--><div class="bodytext" style="font-size:13px; font-family:'Gordita',Arial,Helvetica,sans-serif; color:#848484; margin-bottom:20px;">Data: FactSet; Chart: Matt Phillips</div><p><strong>Key valuation metrics</strong> for AI shares are tumbling, despite claims from executives that they see no looming threat to AI growth.</p><p><strong>The big picture: </strong>Investors appear to be increasingly taking such statements only with the help of heaping handfuls of salt.</p><ul><li>AI's credibility issue was thrown into stark relief last week after Nvidia CEO Jensen Huang had perhaps the worst personal encounter with a pack of senators since Julius Caesar. But it has only gotten worse.</li></ul><p><strong>The latest:</strong> Tech stocks fell again yesterday, with the Nasdaq 100 ending down 1.6%.</p><ul><li>Shares of Nvidia — whose chips are at the heart of the AI ecosystem — slumped another 5.7%.</li><li>The sell-off hit everybody from pure-play AI giant Anthropic to memory makers Micron Technology and Sandisk, neoclouds Nebius and CoreWeave, server slingers like Dell and Super Micro Computer, plug providers Coherent and, well, you get the picture.</li></ul><p><strong>Zoom out:</strong> Investors are simply nowhere near as excited about AI sales growth as they used to be. </p><ul><li>Essentially, that's what the above price-to-sales chart shows. </li><li>Simply put, investors are less willing to pay ultra-high prices, relative to expected sales over the next year, than they were during the most explosive periods of the AI boom.</li></ul><p><strong>Between the lines: </strong>The question is why. </p><ul><li>One reasonable answer is that investors don't really think AI-tied earnings will live up to the forecasts and guidance that companies are giving. </li><li>Given the current firestorm over AI sales to China — thanks to Nvidia — and uncertainty about how important that market is to the AI industry, that seems like a reasonable assumption.</li></ul><p><strong>Case in point:</strong> A <a href="https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html?stream=top" target="_blank">New York Times report</a> yesterday detailed the large share of AI data centers being built throughout Asia with close, and currently legal, ties to China. </p><ul><li>An estimated 60% of all computing power from Southeast Asia is used by Chinese companies, the Times reported, citing the Center for Technology and Statecraft, a think tank.</li><li>That China-centric system, and the sales of chips into it, could be in jeopardy if the Trump administration follows through on plans to <a href="https://www.axios.com/2026/11/16/trump-admin-moves-to-close-china-ai-chip-loophole?stream=top" target="_blank">tighten restrictions on selling AI computing power to Chinese entities</a>.</li></ul><p><strong>Yes, but:</strong> The questions about the AI outlook also go beyond China. </p><ul><li>Investors are increasingly questioning why <a href="https://www.axios.com/2026/11/30/ai-prices-tokens-markets?stream=top" target="_blank">prices for AI tokens</a> are collapsing if demand for AI computing services is so insatiable.</li><li>They're also at sea about seemingly endlessly contradictory claims of imminent cataclysmic risk of the technology. </li><li>On Saturday, OpenAI and Anthropic <a href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears?stream=top" target="_blank">came out with a joint statement</a> seeking to ease concerns about cybersecurity threats posed by AI, after just a few days earlier helping to stoke those worries with a statement with other tech giants urging organizations to immediately upgrade their encryption ASAP. </li></ul><p><strong>Reality check:</strong> All these questions and all this uncertainty resulted in the AI trade getting roughed up once again yesterday. </p><p><strong>What we're watching:</strong> If there is someone, somewhere, who might have the credibility, and the capital, needed to shore up the AI trade with a few well-placed investments and plainspoken interviews. </p><ul><li>Alas, <a href="https://www.axios.com/2026/12/02/buffett-value-investor-stocks?stream=top" target="_blank">Warren Buffett</a> is no longer available.</li></ul></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fai-stocks-nvidia-credibility%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=AI%27s+credibility+issue+is+bigger+than+Jensen+Huang&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fai-stocks-nvidia-credibility%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fai-stocks-nvidia-credibility%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: AI's credibility issue is bigger than Jensen Huang&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AAI's credibility issue is bigger than Jensen Huang%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fai-stocks-nvidia-credibility%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/12/08/ai-stocks-nvidia-credibility?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  2. AI revives an economic fear from the 1990s </span>
+</td>
+</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/cbrown?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Courtenay Brown</a> </span></td></tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%">
+<td style="max-width:100%"> <img alt="Illustration of a man in a business suit and a robot running inside of two connected gears." id="item03" src="https://images.axios.com/NPAuV_k1MWw0aj6729FqkfJCd88=/1920x1080/smart/2025/03/05/191748-1741202268968.jpg" style="width:100%;max-width:100%;height:auto"/> </td>
+</tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%">
+</td>
+</tr>
+<tr style="max-width:100%">
+<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
+<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Lindsey Bailey/Axios</p> </span>
+</td>
+</tr><tr style="max-width:100%">
+<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>The technology expected </strong>to supercharge America's productivity growth could also force businesses to devote more resources to protecting the digital economy from AI itself.</p><p><strong>Why it matters:</strong> In the late 1990s, some Federal Reserve officials fretted that the resources that businesses poured into fixing the Y2K bug would come at the expense of productivity-enhancing investments. </p><ul><li>Now, the cost of defending against AI is a potential wild card in the outlook for a productivity boom.</li></ul><p><strong>Driving the news:</strong> OpenAI and Anthropic <a href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears?stream=top" target="_blank">said over the weekend</a> that their researchers independently discovered weaknesses in the math behind some of the encryption protecting the internet.</p><ul><li>Neither company has cracked the encryption that secures everything from bank transactions to corporate communications. But they believe they plausibly could with enough computing power, as Axios' Jim VandeHei <a href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models?stream=top" target="_blank">reported</a>.</li><li>Federal officials are urging faster adoption of quantum-resistant encryption standards, potentially accelerating costly security upgrades.</li></ul><p><strong>The intrigue:</strong> The technological threats differ — a programming flaw then and a vulnerability in encryption now — but the economic dilemma is familiar.</p><p><strong>Flashback: </strong>Businesses scrambled in the late 1990s to address Y2K, a programming flaw that threatened computer malfunctions when the calendar flipped to 2000.</p><ul><li>Fed economists in <a href="https://www.federalreserve.gov/monetarypolicy/files/fomc19980331gbpt119980325.pdf?stream=top" target="_blank">March 1998</a> — including then-Fed governor Edward Kelley, who <a href="https://www.federalreserve.gov/aboutthefed/files/edward-w-kelley-interview-20100922.pdf?stream=top" target="_blank">spearheaded</a> the central bank's Y2K preparations — estimated that Y2K preparations could temporarily boost economic activity in some industries but would likely be a drag on the economy overall.</li><li>Businesses, for example, were hiring programmers to repair existing software without a corresponding increase in what the firms could produce. </li><li>"[T]his lowers the overall level of productivity in the enterprise, boosts its costs, and reduces its profitability," Kelley <a href="https://www.federalreserve.gov/boarddocs/speeches/1998/19981029.htm?stream=top" target="_blank">said in a speech</a>.</li><li>He estimated the efforts would shave 0.1 to 0.2 percentage point off annual labor productivity growth. <a href="https://www.federalreserve.gov/monetarypolicy/files/fomc19981117gbpt119981112.pdf?stream=top" target="_blank">By that November,</a> Fed economists expected productivity growth to pick up in 2000, partly because that drag would fade.</li></ul><p><strong>Zoom out:</strong> A potential trade-off between security and productivity also emerged after the Sept. 11 terrorist attacks. </p><ul><li>"We are, in effect, currently using part of our increase in efficiency to supply increased security," then-Fed chairman Alan Greenspan <a href="https://fraser.stlouisfed.org/files/docs/historical/greenspan/Greenspan_20011017.pdf?stream=top" target="_blank">told Congress</a> a month after the attacks.</li></ul><p><strong>Yes, but:</strong> Unlike Y2K, the encryption threat has no fixed deadline, so the investment needs are harder to gauge. </p><p><em><a href="https://www.axios.com/2026/12/07/ai-y2k-productivity-encryption?stream=top" target="_blank">Go deeper</a></em><a href="https://www.axios.com/2026/12/07/ai-y2k-productivity-encryption?stream=top" target="_blank"></a>.</p></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F07%2Fai-y2k-productivity-encryption%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=AI+revives+an+economic+fear+from+the+1990s&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F07%2Fai-y2k-productivity-encryption%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F07%2Fai-y2k-productivity-encryption%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: AI revives an economic fear from the 1990s&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AAI revives an economic fear from the 1990s%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F12%2F07%2Fai-y2k-productivity-encryption%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/12/07/ai-y2k-productivity-encryption?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  3. Exclusive: Telecom networks brace for attacks </span>
+</td>
+</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/ssabin?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Sam Sabin</a> </span></td></tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%">
+<td style="max-width:100%"> <img alt="Illustration of a cell phone tower with a lock on it" id="item04" src="https://images.axios.com/U0QWu1Kl7RiSWuPhllPGfeqLQig=/1920x1080/smart/2021/12/09/191713-1639077433075.jpg" style="width:100%;max-width:100%;height:auto"/> </td>
+</tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%">
+</td>
+</tr>
+<tr style="max-width:100%">
+<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
+<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Sarah Grillo/Axios</p> </span>
+</td>
+</tr><tr style="max-width:100%">
+<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>America's telecom giants</strong> are working at breakneck speeds to fend off a new wave of AI-powered hackers — and, so far, many of their long-standing defenses are holding up, five top industry security executives told Axios.</p><p><strong>Why it matters:</strong> AI is making it easier to launch sophisticated cyberattacks and harder for even the best-resourced companies to keep their networks secure.</p><p><strong>Driving the news:</strong> Axios exclusively spoke with the security leaders at AT&amp;T, Comcast, T-Mobile, Lumen Technologies and Ericsson during last week's Telecommunications Cyber Cup Challenge, a cyber defense competition hosted by AT&amp;T and SimSpace in Washington, D.C.</p><p><strong>By the numbers:</strong> Security operations have been in overdrive in recent months.</p><ul><li>Before September, Comcast's security team typically conducted one or two hunts a day for potential intruders. On a single day in November, it conducted 13, said Noopur Davis, the company's global chief information security officer.</li><li>Two years ago, T-Mobile would mobilize teams across the company to address a particularly urgent software flaw roughly once a year. Now, that's happening once or twice a month, said Mark Clancy, the company's senior vice president of cybersecurity.</li></ul><p><strong>Between the lines:</strong> AI tools that automatically stop attacks and fix software flaws are lagging behind AI hacking tools. Davis estimates that reliable automated responses could still be about a year away.</p><p><strong>What's next:</strong> The communications sector's top security chiefs don't expect today's AI hacking tools to remain as easy to block. Comcast is already reviewing what it's learned from attacks using open-source autonomous frameworks to prepare for the next generation of these tools, Davis said.</p><p><em><a href="https://www.axios.com/2026/12/08/us-telecom-ai-cyberattacks?stream=top" target="_blank">Keep reading</a></em><a href="https://www.axios.com/2026/12/08/us-telecom-ai-cyberattacks?stream=top" target="_blank"></a>.</p></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fus-telecom-ai-cyberattacks%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Exclusive%3A+U.S.+telecom+networks+brace+for+AI+attacks&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fus-telecom-ai-cyberattacks%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fus-telecom-ai-cyberattacks%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Exclusive: U.S. telecom networks brace for AI attacks&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AExclusive: U.S. telecom networks brace for AI attacks%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F12%2F08%2Fus-telecom-ai-cyberattacks%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/12/08/us-telecom-ai-cyberattacks?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
+A MESSAGE FROM GOLDMAN SACHS PRIVATE WEALTH MANAGEMENT
+</p></td></tr>
+<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">Specialized lending for the wealth you’ve built</span></td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td style="max-width:100%">
+<a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34872037.463896428;dc_trk_aid=658469519;dc_trk_cid=269642598;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?axios_adlink=1" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJC12sOxURABGAEoATIIB4iwAAZ5LT8" style="width:100%;max-width:100%;height:auto"/></a>
+</td></tr>
+<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
+<p>Access a full suite of specialized lending options and customized financing for eligible Goldman Sachs Private Wealth Management clients.</p>
+<p>Explore lending for major purchases, such as aviation, yachts, fine art, and collectibles.</p>
+<p><a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34872037.463896428;dc_trk_aid=658469519;dc_trk_cid=269642598;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?axios_adlink=1" target="_blank">Learn more.</a></p>
+</td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
+<tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  4. Training data </span>
+</td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><ul><li>California lawmakers are looking to embed <a href="https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?mod=hp_lead_pos11&amp;stream=top" target="_blank">safety evaluators</a> inside AI companies as part of a new bill. (WSJ)</li><li><a href="https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/?stream=top" target="_blank">Wired</a> went long on all the legal exposure Nvidia CEO Jensen Huang could face. </li></ul></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D4%26utm_term%3Dfbsocialshare%23story4&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Training+data&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D4%26utm_term%3Dtwsocialshare%23story4&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D4%26utm_term%3Dlisocialshare%23story4&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Training data&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0ATraining data%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D4%26utm_term%3Demshare%23story4" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html?chunk=4&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story4" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  5. + This </span>
+</td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>The former child actor</strong> from "The Ring," David Dorfman, is <a href="https://www.dailymail.com/tvshowbiz/article-16349329/David-Dorfman-Ring-investigation-Nvidia-CEO.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=social-twitter_dailymailus&amp;stream=top" target="_blank">on the House team investigating</a> Jensen Huang. Dorfman questioned Huang in his role as general counsel for the House Select Committee on China. Never forget your roots. </p></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D5%26utm_term%3Dfbsocialshare%23story5&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=%2B+This&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D5%26utm_term%3Dtwsocialshare%23story5&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D5%26utm_term%3Dlisocialshare%23story5&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: + This&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0A+ This%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html%3Fchunk%3D5%26utm_term%3Demshare%23story5" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-b9f221c4-dbd2-450e-a33d-c84a81433406.html?chunk=5&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story5" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
+A MESSAGE FROM GOLDMAN SACHS PRIVATE WEALTH MANAGEMENT
+</p></td></tr>
+<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">Less to manage, more of what matters</span></td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td style="max-width:100%">
+<a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34872037.463895945;dc_trk_aid=658466159;dc_trk_cid=269644248;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?axios_adlink=3" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJC12vOdGRABGAEoATII14blgb0s6wU" style="width:100%;max-width:100%;height:auto"/></a>
+</td></tr>
+<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
+<p>Goldman Sachs Private Wealth Management helps ultra-high-net-worth families create a legacy that can span generations. A curated network of services is designed to meet your lifestyle and family office needs.</p>
+<p><a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34872037.463895945;dc_trk_aid=658466159;dc_trk_cid=269644248;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?axios_adlink=3" target="_blank">Learn more.</a></p>
+</td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
+<tr style="max-width:100%">
+<td class="v" style="padding:20px 3.5% 10px;margin:0;line-height:1.75;border-bottom:10px solid #f5f5f5;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Georgia,serif;max-width:100%"><p><em>Thanks to Bradley Olson for editing this newsletter and Matt Piper for copy editing.</em></p></td>
+</tr> <tr style="max-width:100%"><td class="l" style="padding:24px 4%;margin:0;line-height:1.75;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Arial,sans-serif;max-width:100%"><table cellpadding="0" cellspacing="0" style="margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td style="font-size:0;max-width:100%"><img alt="HQ" border="0" src="https://static.axios.com/img-email/smart-brevity.gif" style="width:100%;max-width:87px;min-width:64px;max-width:100%;height:auto"/></td><td style="max-width:100%"><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td class="m" style="padding-left:20px;font-family:'NB International Pro','Helvetica','Helvetica Neue';max-width:100%"><div class="hq-cta-text-header" style="font-size:17px;color:#333335">👆 Like this comms style and format?</div><div class="hq-cta-text-body" style="padding-top:6px;font-size:14px;color:#656568;line-height:1.5">It's called Smart Brevity®. <a href="https://www.axioshq.com/demo?stream=top">Bring it to your org</a> — via hands-on training or internal comms software — to harness its power and impact.</div></td></tr></table></td></tr></table></td></tr>
+</table><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" style="padding:0 5%;line-height:1.75;max-width:100%"><span class="b" style="font-size:12px;line-height:1.75;color:#333335"><p>Axios thanks our partners for supporting our journalism.<br/><a href="https://www.axios.com/advertise?stream=top" style="color:#333335">Advertise with us.</a></p><p>Read more about Axios' <a href="https://www.axios.com/about?stream=top" style="color:#333335">mission</a>, <a href="https://www.axios.com/about/ethics?stream=top" style="color:#333335">ethics</a> and <a href="https://www.axios.com/about/ai?stream=top" style="color:#333335">how we use AI in our journalism</a>. You can reach the authors by replying to this email.<br/>Sponsorship has no influence on editorial content.</p></span><span class="b" style="font-size:12px;line-height:1.75;color:#333335">Axios, PO Box 101060, Arlington VA 22201</span></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" height="30" style="max-width:100%"><p class="b" style="font-size:12px;line-height:1.75;color:#333335">Follow Axios across:</p><a href="https://www.facebook.com/axiosnews/?stream=top" target="_blank"><img alt="Axios on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.twitter.com/axios/?stream=top" target="_blank"><img alt="Axios on X" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.instagram.com/axios/?stream=top" target="_blank"><img alt="Axios on Instagram" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-instagram-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.linkedin.com/company/axios-media?stream=top" target="_blank"><img alt="Axios on LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td height="70" style="height:70px;font-size:0;max-width:100%"> </td></tr></table>
+</td>
+</tr>
+</table>
+<div class="j" style="white-space:nowrap;font:15px courier;line-height:0">                                             </div>
+<a href="https://link.axios.com/oc/69ed94405b9537219f092f10t25ho.4t15/069adb01" style="color:#f5f5f5"> </a>
+</body>
+</html>
+]]></content:encoded>
+      <guid isPermaLink="false">20261208092827.48809292.224249@sailthru.com</guid>
+      <enclosure url="https://datawrapper.dwcdn.net/GKQY8/fallback.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 08 Dec 2026 09:28:27 -0500</pubDate>
     </item>
   </channel>
 </rss>
