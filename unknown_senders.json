@@ -10,7 +10,7 @@
     ]
   },
   "\"Cameron Peters, Vox\" <newsletter@vox.com>": {
-    "count": 46,
+    "count": 47,
     "subjects": [
       "Trump's taxpayer-funded propaganda blitz",
       "Log off with a defense of human-made art",
@@ -20,13 +20,13 @@
     ]
   },
   "DeviantArt <noreply@deviantart.com>": {
-    "count": 16,
+    "count": 15,
     "subjects": [
-      "Your profile is almost complete!",
       "September's looking good on you \ud83c\udf42",
       "Gain access to the Core of DeviantArt",
       "djdndjxndneksn, your inspiration has arrived!",
-      "Your October Halloween Hub is here"
+      "Your October Halloween Hub is here",
+      "FLASH SALE: Save 50% on Core Membership"
     ]
   },
   "Vox <contribute@vox.com>": {
@@ -60,6 +60,12 @@
     "count": 1,
     "subjects": [
       "A Trump foe goes to jail"
+    ]
+  },
+  "POLITICO  <events@live.politico.com>": {
+    "count": 1,
+    "subjects": [
+      "Keep following the stories from the POLITICO Decoded Summit"
     ]
   }
 }
