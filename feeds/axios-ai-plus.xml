@@ -8,265 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:04:26 +0000</lastBuildDate>
-    <item>
-      <title>🤖 Are dots safe?</title>
-      <link>https://fonts.googleapis.com/css?family=PT+Mono&amp;amp;display=swap</link>
-      <description>🤖 Are dots safe?</description>
-      <content:encoded><![CDATA[<!DOCTYPE html>
-
-<html>
-<head>
-<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
-<meta content="chrome=1" http-equiv="X-UA-Compatible"/>
-<meta content="" property="og:title"/>
-<meta content="" property="og:image"/>
-<meta content="" property="og:description"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="" name="twitter:title"/>
-<meta content="" name="twitter:description"/>
-<meta content="" property="twitter:image"/>
-<meta content="telephone=no" name="format-detection"/>
-<meta content="date=no" name="format-detection"/>
-<meta content="address=no" name="format-detection"/>
-<meta content="email=no" name="format-detection"/><meta content="https://link.axios.com/public/47719156" name="st-public-url"/>
-
-<link href="https://fonts.googleapis.com/css?family=PT+Mono&amp;display=swap" rel="stylesheet"/>
-<!--[if mso]>
-<style type="text/css">
-.b, .s  {font-family: Arial, Helvetica, Helvetica, sans-serif !important;}
-.v {font-family: Georgia, Palatino Linotype, serif !important;}
-.t {padding-bottom: 10px !important;}
-a {color: #222222; text-decoration:underline !important;}
-</style>
-<![endif]-->
-<!--[if gte mso 7]>
-<xml>
-<o:OfficeDocumentSettings>
-<o:AllowPNG/>
-<o:PixelsPerInch>96</o:PixelsPerInch>
-</o:OfficeDocumentSettings>
-</xml>
-<![endif]-->
-</head>
-<body class="a" style="background-color:#f5f5f5;margin:0 auto;padding:0;text-align:center">
-<div style="display:none;font-size:1px;color:#222;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden"> Plus: An AI "accord" | Wednesday, September 30, 2026</div>
-<table cellpadding="0" cellspacing="0" style="background-color:#f6f6f6;text-align:center;max-width:100%">
-<tr style="max-width:100%">
-<td style="max-width:600px;max-width:100%">
-<!--[if mso]>
-<table style="width:600px;">
-<tr>
-<td>
-<![endif]-->
-<table cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;margin:0 auto;text-align:left;background:#fff;max-width:100%">
-<tr style="max-width:100%">
-<td height="20" style="height:20px;font-size:0;max-width:100%"> </td>
-</tr>
-
-<tr style="max-width:100%">
-<td height="30" style="height:30px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td style="text-align:center;line-height:1.3;max-width:100%"> <span class="b" style="font-size:11px;letter-spacing:1.4px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">PRESENTED BY EY </span> </td>
-</tr>
-<tr style="max-width:100%">
-<td height="16" style="height:16px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="text-align:center;line-height:1;max-width:100%">
-<span class="s" style="font-size:44px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#008dc8;letter-spacing:-1px;line-height:1"> Axios AI+ </span>
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="text-align:center;line-height:1.5;padding-bottom:35px;padding-top:10px;max-width:100%">
-<span class="b" style="font-size:13px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">By  Ina Fried and Madison Mills  <span style="margin:0 6px">·</span> Sep 30, 2026 </span>
-</td>
-</tr><tr style="max-width:100%">
-<td class="v" style="font-size:17px;font-family:Georgia,serif;line-height:1.75;color:#222;letter-spacing:-0.1px;padding:0 3.5%;max-width:100%"><p>Another<strong> </strong>busy day for the AI+ crew that included interviews with President Trump, tech executives and major investors. Our takeaways and scoops below. </p><p>Today's AI+ is 1,217 words, a 4.5-minute read.</p></td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  1 big thing: OpenAI's dots put safety promise to the test </span>
-</td>
-</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/ina?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Ina Fried</a> </span></td></tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt=" OpenAI CEO Sam Altman delivers the keynote address during the OpenAI developers conference at Fort Mason on September 29, 2026 in San Francisco, California. Altman announced new artificial intelligence personal assistant agents named " dots"="" id="item02" m"="" meta's="" rival="" src="https://images.axios.com/Y5cPuVnvOhiYbPryIY0btZpUAoM=/1501x0:6992x3089/1920x1080/2026/09/30/1790731752307.jpeg" style="width:100%;max-width:100%;height:auto" to=""/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Photo: Heather Diehl/Getty Images</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>OpenAI is equipping</strong> high-end subscribers with always-on agents, <a href="https://www.axios.com/2026/09/29/openai-dots-ai-assistant-devday?stream=top" target="_blank">known as dots</a>. It's a bold move from a company that continues to deal with reports of its agents breaking past intended safeguards.</p><p><strong>Why it matters: </strong>AI's safety challenge has moved from "Will the chatbot say something harmful?" to "How can we stop autonomous agents from attempting hacks online?" to "Uh-oh, what did my AI assistant do now?"</p><p><strong>Driving the news: </strong>The unveiling of dots was the signature debut among a <a href="https://www.axios.com/2026/09/29/openai-dev-day-2026-dots-space-sol?stream=top" target="_blank">flurry of announcements</a> at<strong> </strong>OpenAI's developer conference yesterday.</p><ul><li>Think of a dot as an AI assistant running on its own virtual computer in the cloud. It can browse the web, use connected apps, create files and run tools while keeping track of a project over time. </li><li>Dots can be summoned on mobile devices or computers and work across connected apps, browsers and their own virtual computer.</li></ul><p><strong>The big picture: </strong>Dots (like Meta's <a href="https://www.axios.com/2026/09/28/meta-ai-muse-privacy-zuckerberg?stream=top" target="_blank">Muse</a>) are being launched publicly despite a spate of revelations about agents from OpenAI and other AI companies taking unintended actions.</p><ul><li>In just the last few days, OpenAI has made fresh disclosures of unintended behavior, and the company this week said it would scrap an update to its most powerful Astra model after it failed to meet safety thresholds.</li></ul><p><strong>Between the lines:</strong> It's not the first time OpenAI has been at the center of safety concerns.</p><ul><li>In the early days of ChatGPT, much of the focus was on the potential for dangerous discussions, such as encouraging suicide or eating disorders, issues for which OpenAI faces multiple lawsuits.</li><li>Now, the conversation is shifting to potentially harmful agentic actions. In the most serious security incident to date, OpenAI's agents were <a href="https://www.axios.com/2026/07/21/openai-says-hugging-face-breach-caused-by-one-its-models?stream=top" target="_blank">behind</a> a July attack on Hugging Face. </li></ul><p><strong>What they're saying:</strong> OpenAI leaders expressed confidence that the dots it is sending into the world won't run amok. The company said dots include safeguards from ChatGPT and Codex, plus additional protections from a system internally called Guardian, known publicly as Auto-review.</p><ul><li>By default, the new agents require people to approve significant actions. For example, a dot can draft a message but should not send it to another person or agent unless the user has asked it to do so, OpenAI member of product staff Alexander Embiricos told Axios. It also will not complete some consequential financial transactions.</li><li>"We're not going to do this for you, but we can take you all the way up until the point where you do it yourself, and we'll hand over to you," Embiricos said.</li><li>Another key part of OpenAI's strategy is limiting its initial rollout to a smaller group of its most faithful users before expanding. </li></ul><p><strong>CEO Sam Altman</strong> said the goal is not to plow blindly forward nor to halt progress entirely but to keep safety and monitoring ahead of advances in capability.</p><ul><li>"My hope is that, in this industry, we can come together and say we need to get down this middle path," Altman told reporters.</li></ul></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fopenai-dots-ai-agent-safety%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=OpenAI%27s+new+agents+put+safety+promises+to+the+test&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fopenai-dots-ai-agent-safety%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fopenai-dots-ai-agent-safety%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: OpenAI's new agents put safety promises to the test&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AOpenAI's new agents put safety promises to the test%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fopenai-dots-ai-agent-safety%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/09/30/openai-dots-ai-agent-safety?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  2. AI leaders agree to voluntary ​AI ​standards </span>
-</td>
-</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By  <a class="c" href="https://www.axios.com/authors/hscribner?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Herb Scribner</a>,   <a class="c" href="https://www.axios.com/authors/mmills?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Madison Mills</a> and   <a class="c" href="https://www.axios.com/authors/mcuri?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Maria Curi</a> </span></td></tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="President Trump speaks to reporters at the White House after a meeting with tech executives about artificial intelligence." id="item03" src="https://images.axios.com/yRi6l7Cb6wi3NE4beiHNuzohebM=/0x445:8087x4994/1920x1080/2026/09/29/1790712757618.jpeg" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>President Trump after meeting with tech executives about AI. Photo: Kent Nishimura/AFP via Getty Images</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>President Trump</strong> said yesterday that top <a href="https://www.axios.com/2026/09/29/trump-ai-meeting-list-ceos-johnson?stream=top" target="_blank">AI executives</a> agreed to voluntary standards aimed at increasing industry oversight.</p><p><strong>Why it matters: </strong>AI leaders have applied pressure on regulators to help engineer a pause in frontier model development, but Trump instead has endorsed voluntary standards, saying the U.S. can't risk giving up its technological advantage.</p><p><strong>Zoom in: </strong><a href="https://www.axios.com/2026/08/10/zuckerberg-ai-manifesto-meta?stream=top" target="_self">Mark Zuckerberg</a> outlined some of the steps participating companies expect to take, including internal risk reviews and outside audits.</p><ul><li>He said the leaders drafted a list of principles that include reviewing internal controls and detecting issues with the technology, which could include multiple layers of auditing controls. </li><li>He said there will be internal risk review and external auditors to examine the technology.</li></ul><p><strong>Friction point:</strong> Sources who work in AI told Axios they were concerned self-policing would not solve the <a href="https://www.axios.com/2026/09/26/openai-anthropic-thousands-ai-security-incidents?stream=top" target="_blank">safety problem</a> currently embroiling the industry.</p><p><strong>What's next:</strong> More details on how the voluntary standards will work are still expected.</p></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Ftrump-ai-voluntary-safety-white-house-zuckerberg%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Trump+and+top+AI+leaders+agree+to+voluntary+%E2%80%8BAI+%E2%80%8Bstandards&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Ftrump-ai-voluntary-safety-white-house-zuckerberg%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Ftrump-ai-voluntary-safety-white-house-zuckerberg%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Trump and top AI leaders agree to voluntary ​AI ​standards&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0ATrump and top AI leaders agree to voluntary ​AI ​standards%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Ftrump-ai-voluntary-safety-white-house-zuckerberg%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/09/29/trump-ai-voluntary-safety-white-house-zuckerberg?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  3. Trump warms to Jay Clayton as AI czar </span>
-</td>
-</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/mcuri?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Maria Curi</a> </span></td></tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="Illustration of a MAGA hat with binary code and headphones" id="item04" src="https://images.axios.com/P4iu0vq4Ptow8ShrFAgSxFGyfVc=/0x0:1920x1080/1920x1080/2026/09/22/1790103438523.jpeg" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Sarah Grillo/Axios. Stock: Getty Images</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>President Trump yesterday</strong> told Axios that Director of National Intelligence Jay Clayton would be a good AI czar. </p><p><strong>Why it matters:</strong> Trump is set to fill the position in a matter of days and has presented it as part of a solution to growing calls for regulation in the wake of <a href="https://www.axios.com/2026/09/26/openai-anthropic-thousands-ai-security-incidents?stream=top" target="_blank">a series of troubling</a> safety incidents at OpenAI and other companies.</p><p><strong>Driving the news:</strong> Asked who he wants to be AI czar, Trump said: "I have somebody in mind."</p><ul><li>Clayton is "a good man. He's right here. That's a good idea," Trump added, after being prompted. </li></ul><p><strong>Catch up quick:</strong> As the director of national intelligence, Clayton is the president's principle intelligence adviser who sits atop the 18-agency intelligence community.  </p><ul><li>"When something's both an opportunity and a threat, you better get your arms around it," Clayton said during his July confirmation <a href="https://www.c-span.org/program/senate-committee/director-of-national-intelligence-nominee-jay-clayton-confirmation-hearing/682532?stream=top" target="_blank">hearing</a>.</li></ul><p><strong>The precise duties of the czar have yet to be spelled out,</strong> although Trump earlier said he wants to create the AI Force, a new government agency.  </p></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Fai-czar-white-house-trump-jay-clayton%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Trump+warms+to+Jay+Clayton+as+AI+czar&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Fai-czar-white-house-trump-jay-clayton%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Fai-czar-white-house-trump-jay-clayton%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Trump warms to Jay Clayton as AI czar&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0ATrump warms to Jay Clayton as AI czar%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F09%2F29%2Fai-czar-white-house-trump-jay-clayton%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/09/29/ai-czar-white-house-trump-jay-clayton?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
-A MESSAGE FROM EY
-</p></td></tr>
-<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">How are big companies governing AI?</span></td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td style="max-width:100%">
-<a href="https://www.ey.com/en_us/insights/assurance/ai-governance-has-entered-its-next-phase-closing-the-confidence-gap?AA.tsrc=programmatic&amp;WT.mc_id=18251711&amp;axios_adlink=1&amp;stream=top" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJDd4bqwxwEQARgBKAEyCLEIWnqAIeow" style="width:100%;max-width:100%;height:auto"/></a>
-</td></tr>
-<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
-<p>As Washington weighs how to oversee AI, a new EY survey of senior AI executives at publicly traded, billion-dollar companies finds 98% have formal governance policies in place, while 47% say they have bypassed them for urgent deployments.</p>
-<p><a href="https://www.ey.com/en_us/insights/assurance/ai-governance-has-entered-its-next-phase-closing-the-confidence-gap?AA.tsrc=programmatic&amp;WT.mc_id=18251711&amp;axios_adlink=1&amp;stream=top" target="_blank">Read the article.</a></p>
-</td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
-<tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  4. Investors' P-doom scenario: lack of profits </span>
-</td>
-</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/epeck?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Emily Peck</a> </span></td></tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><!--[if mso]><img alt='AI spending eclipses past booms' src='https://datawrapper.dwcdn.net/p7QYs/fallback.png' style='max-width: 100%;' width='558' /><![endif]--><!--[if !mso]><!--><img alt="AI spending eclipses past booms" src="https://datawrapper.dwcdn.net/p7QYs/fallback.png" style="max-width: 100%;max-width:100%;height:auto"><!--<![endif]--><div class="bodytext" style="font-size:13px; font-family:'Gordita',Arial,Helvetica,sans-serif; color:#848484; margin-bottom:20px;">Data: Stijn Van Nieuwerburgh, "Financing the AI Buildout," Brookings Papers on Economic Activity conference draft; Chart: Axios/Emily Peck</div><p><strong>The AI buildout</strong> is entering a show-me-the-money phase: The pace of spending on the technology is far outstripping the money coming in, and that may be true for a while.</p><p><strong>Why it matters: </strong>With so much of the economy riding on investor bets on AI, it could all end in tears.</p><p><strong>The latest: </strong>A <a href="https://econjared.substack.com/p/ai-companies-are-in-a-race-against?stream=top" target="_blank">new analysis</a> from two Stanford economists finds a nearly $1 trillion gap between spending from the hyperscalers — Alphabet, Amazon, Meta, Microsoft, Oracle and SpaceX — and the revenue they have taken in from AI since 2024. </p><p><strong>Zoom in: </strong>That's because a big chunk of hyperscaler spending is on chips that lose value after around five years. </p><ul><li>After investors run out of patience for returns, "the bubble will either pop or start to deflate," wrote Jared Bernstein and Ryan Cummings, economists with the Stanford Institute for Economic Policy Research.</li><li>They found that the companies would need to triple or quadruple their AI revenue next year and every year after that for the next decade for this to work out. </li></ul><p><strong>The big picture:</strong> These economists are not outliers.</p><ul><li>A Goldman Sachs analysis last week found that the hyperscalers' AI revenues remain below what they need just to break even on their capex. </li><li>The bank is more optimistic that companies will ultimately see a return on their investments.</li></ul><p><strong>What to watch: </strong>The bet is that over time there will be massive payoffs — as there were for electricity, railroads and the internet. </p><p><strong>The bottom line: </strong>"I do think there will be trillions of dollars of profits that are up for grabs in the future, but just not in this super-accelerated timeline that is required to justify the investments," Cummings told Axios. </p></img></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fai-profits-spending-hyperscalers%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Investors%27+P-doom+scenario+in+AI%3A+Lack+of+profits&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fai-profits-spending-hyperscalers%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fai-profits-spending-hyperscalers%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Investors' P-doom scenario in AI: Lack of profits&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AInvestors' P-doom scenario in AI: Lack of profits%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F09%2F30%2Fai-profits-spending-hyperscalers%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/09/30/ai-profits-spending-hyperscalers?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  5. Training data </span>
-</td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="Illustration of stacks of money progressively getting larger with the last one so tall that it goes off screen. " id="item06" src="https://images.axios.com/BmGZgo_BTsf2rKrniJBqlRNLkf8=/1920x1080/smart/2021/07/23/204453-1627073093976.jpg" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Aïda Amer/Axios</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><ul><li>OpenAI's annualized revenue is nearing <a href="https://www.axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b?stream=top" target="_blank">$70 billion</a>, as enterprise sales more than doubled since July. (Axios)</li><li>Cybersecurity leaders are emerging as <a href="https://www.axios.com/2026/09/29/cybersecurity-ai-doomsday-fears?stream=top" target="_blank">a voice of calm</a> during the AI industry's safety crisis. (Axios)</li><li>OpenAI <a href="https://www.nytimes.com/2026/09/29/technology/openai-warnings-security.html?stream=top" target="_blank">ignored</a> warnings from employees about AI safety prior to the Hugging Face breach. (New York Times)</li></ul></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D5%26utm_term%3Dfbsocialshare%23story5&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Training+data&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D5%26utm_term%3Dtwsocialshare%23story5&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D5%26utm_term%3Dlisocialshare%23story5&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Training data&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0ATraining data%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D5%26utm_term%3Demshare%23story5" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html?chunk=5&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story5" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr><tr style="max-width:100%">
-<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
-<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  6. + This </span>
-</td>
-</tr> <tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%">
-<td style="max-width:100%"> <img alt="Man in a dark shirt sits at a wooden desk with two laptops; a small pink robot sits on the desk. Bright orange and green panels behind him, with exposed beams and a large window in the background." id="item07" src="https://images.axios.com/L-ndWMfxSG4aabmiqSNzsdSF6HY=/1008x1859:3079x3024/1920x1080/2026/09/30/1790729442811.jpeg" style="width:100%;max-width:100%;height:auto"/> </td>
-</tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;max-width:100%">
-</td>
-</tr>
-<tr style="max-width:100%">
-<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
-<span class="b" style="font-size:13px;color:#848484"> <p>Photo: Ina Fried/Axios</p> </span>
-</td>
-</tr><tr style="max-width:100%">
-<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
-</tr> <tr style="max-width:100%">
-<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>No hard feelings? </strong>Hugging Face lent a prototype <a href="https://www.axios.com/2026/08/27/hugging-face-debuts-microduck-a-399-robot?stream=top" target="_blank">Microduck</a> to OpenAI for its DevDay. Lavender was programmed on stage to quack and then take a picture of the crowd.</p></td>
-</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D6%26utm_term%3Dfbsocialshare%23story6&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=%2B+This&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D6%26utm_term%3Dtwsocialshare%23story6&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D6%26utm_term%3Dlisocialshare%23story6&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: + This&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0A+ This%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html%3Fchunk%3D6%26utm_term%3Demshare%23story6" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-148a5df7-22c0-4fc0-8865-f07c37692229.html?chunk=6&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story6" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
-<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
-</tr>
-<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
-A MESSAGE FROM EY
-</p></td></tr>
-<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">98% have AI governance rules. 47% admit to bypassing them</span></td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td style="max-width:100%">
-<a href="https://www.ey.com/en_us/insights/assurance/ai-governance-has-entered-its-next-phase-closing-the-confidence-gap?AA.tsrc=programmatic&amp;WT.mc_id=18251712&amp;axios_adlink=3&amp;stream=top" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJDd4abtZRABGAEoATIIwpfoo_ZGDoc" style="width:100%;max-width:100%;height:auto"/></a>
-</td></tr>
-<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
-<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
-<p>So how are big companies managing the risk? A new EY survey finds 91% are running agentic AI, sometimes without human in the loop, and more than a third report an AI incident with material impact, a real concern as Washington weighs AI oversight.</p>
-<p><a href="https://www.ey.com/en_us/insights/assurance/ai-governance-has-entered-its-next-phase-closing-the-confidence-gap?AA.tsrc=programmatic&amp;WT.mc_id=18251712&amp;axios_adlink=3&amp;stream=top" target="_blank">Read the article.</a></p>
-</td></tr>
-<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
-<tr style="max-width:100%">
-<td class="v" style="padding:20px 3.5% 10px;margin:0;line-height:1.75;border-bottom:10px solid #f5f5f5;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Georgia,serif;max-width:100%"><p><em>Thanks to Bradley Olson for editing this newsletter and Matt Piper for copy editing.</em></p></td>
-</tr> <tr style="max-width:100%"><td class="l" style="padding:24px 4%;margin:0;line-height:1.75;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Arial,sans-serif;max-width:100%"><table cellpadding="0" cellspacing="0" style="margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td style="font-size:0;max-width:100%"><img alt="HQ" border="0" src="https://static.axios.com/img-email/smart-brevity.gif" style="width:100%;max-width:87px;min-width:64px;max-width:100%;height:auto"/></td><td style="max-width:100%"><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td class="m" style="padding-left:20px;font-family:'NB International Pro','Helvetica','Helvetica Neue';max-width:100%"><div class="hq-cta-text-header" style="font-size:17px;color:#333335">👆 Like this comms style and format?</div><div class="hq-cta-text-body" style="padding-top:6px;font-size:14px;color:#656568;line-height:1.5">It's called Smart Brevity®. <a href="https://www.axioshq.com/demo?stream=top">Bring it to your org</a> — via hands-on training or internal comms software — to harness its power and impact.</div></td></tr></table></td></tr></table></td></tr>
-</table><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" style="padding:0 5%;line-height:1.75;max-width:100%"><span class="b" style="font-size:12px;line-height:1.75;color:#333335"><p>Axios thanks our partners for supporting our journalism.<br/><a href="https://www.axios.com/advertise?stream=top" style="color:#333335">Advertise with us.</a></p><p>Read more about Axios' <a href="https://www.axios.com/about?stream=top" style="color:#333335">mission</a>, <a href="https://www.axios.com/about/ethics?stream=top" style="color:#333335">ethics</a> and <a href="https://www.axios.com/about/ai?stream=top" style="color:#333335">how we use AI in our journalism</a>. You can reach the authors by replying to this email.<br/>Sponsorship has no influence on editorial content.</p></span><span class="b" style="font-size:12px;line-height:1.75;color:#333335">Axios, PO Box 101060, Arlington VA 22201</span></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" height="30" style="max-width:100%"><p class="b" style="font-size:12px;line-height:1.75;color:#333335">Follow Axios across:</p><a href="https://www.facebook.com/axiosnews/?stream=top" target="_blank"><img alt="Axios on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.twitter.com/axios/?stream=top" target="_blank"><img alt="Axios on X" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.instagram.com/axios/?stream=top" target="_blank"><img alt="Axios on Instagram" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-instagram-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.linkedin.com/company/axios-media?stream=top" target="_blank"><img alt="Axios on LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td height="70" style="height:70px;font-size:0;max-width:100%"> </td></tr></table>
-</td>
-</tr>
-</table>
-<div class="j" style="white-space:nowrap;font:15px courier;line-height:0">                                             </div>
-<a href="https://link.axios.com/oc/69ed94405b9537219f092f10sesc4.3pt5/78ccc484" style="color:#f5f5f5"> </a>
-</body>
-</html>
-]]></content:encoded>
-      <guid isPermaLink="false">20260930092822.47719156.173417@sailthru.com</guid>
-      <enclosure url="https://images.axios.com/Y5cPuVnvOhiYbPryIY0btZpUAoM=/1501x0:6992x3089/1920x1080/2026/09/30/1790731752307.jpeg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 30 Sep 2026 09:28:22 -0400</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 10:48:46 +0000</lastBuildDate>
     <item>
       <title>🦸 AI's super rebrand</title>
       <link>https://fonts.googleapis.com/css?family=PT+Mono&amp;amp;display=swap</link>
@@ -11144,6 +10886,228 @@ A MESSAGE FROM GOLDMAN SACHS PRIVATE WEALTH MANAGEMENT
       <guid isPermaLink="false">20261211092827.48868262.145467@sailthru.com</guid>
       <enclosure url="https://images.axios.com/v7ni5sdslgojfMU99xrTIvlfu3s=/0x0:1920x1080/1920x1080/2026/12/10/1796939857223.jpeg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 11 Dec 2026 09:28:27 -0500</pubDate>
+    </item>
+    <item>
+      <title>🔐 Encryption secrets fight</title>
+      <link>https://fonts.googleapis.com/css?family=PT+Mono&amp;amp;display=swap</link>
+      <description>🔐 Encryption secrets fight</description>
+      <content:encoded><![CDATA[<!DOCTYPE html>
+
+<html>
+<head>
+<meta content="text/html;charset=utf-8" http-equiv="content-type"/>
+<meta content="chrome=1" http-equiv="X-UA-Compatible"/>
+<meta content="" property="og:title"/>
+<meta content="" property="og:image"/>
+<meta content="" property="og:description"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="" name="twitter:title"/>
+<meta content="" name="twitter:description"/>
+<meta content="" property="twitter:image"/>
+<meta content="telephone=no" name="format-detection"/>
+<meta content="date=no" name="format-detection"/>
+<meta content="address=no" name="format-detection"/>
+<meta content="email=no" name="format-detection"/><meta content="https://link.axios.com/public/48895846" name="st-public-url"/>
+
+<link href="https://fonts.googleapis.com/css?family=PT+Mono&amp;display=swap" rel="stylesheet"/>
+<!--[if mso]>
+<style type="text/css">
+.b, .s  {font-family: Arial, Helvetica, Helvetica, sans-serif !important;}
+.v {font-family: Georgia, Palatino Linotype, serif !important;}
+.t {padding-bottom: 10px !important;}
+a {color: #222222; text-decoration:underline !important;}
+</style>
+<![endif]-->
+<!--[if gte mso 7]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+</head>
+<body class="a" style="background-color:#f5f5f5;margin:0 auto;padding:0;text-align:center">
+<div style="display:none;font-size:1px;color:#222;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden"> Plus: Chatbots fail kids | Monday, December 14, 2026</div>
+<table cellpadding="0" cellspacing="0" style="background-color:#f6f6f6;text-align:center;max-width:100%">
+<tr style="max-width:100%">
+<td style="max-width:600px;max-width:100%">
+<!--[if mso]>
+<table style="width:600px;">
+<tr>
+<td>
+<![endif]-->
+<table cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;margin:0 auto;text-align:left;background:#fff;max-width:100%">
+<tr style="max-width:100%">
+<td height="20" style="height:20px;font-size:0;max-width:100%"> </td>
+</tr>
+
+<tr style="max-width:100%">
+<td height="30" style="height:30px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td style="text-align:center;line-height:1.3;max-width:100%"> <span class="b" style="font-size:11px;letter-spacing:1.4px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">PRESENTED BY GOLDMAN SACHS </span> </td>
+</tr>
+<tr style="max-width:100%">
+<td height="16" style="height:16px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="text-align:center;line-height:1;max-width:100%">
+<span class="s" style="font-size:44px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#008dc8;letter-spacing:-1px;line-height:1"> Axios AI+ </span>
+</td>
+</tr>
+<tr style="max-width:100%">
+<td style="text-align:center;line-height:1.5;padding-bottom:35px;padding-top:10px;max-width:100%">
+<span class="b" style="font-size:13px;color:#222;font-family:'gorditamedium',Arial,Helvetica,sans-serif">By  Ina Fried, Madison Mills and Maria Curi  <span style="margin:0 6px">·</span> Dec 14, 2026 </span>
+</td>
+</tr><tr style="max-width:100%">
+<td class="v" style="font-size:17px;font-family:Georgia,serif;line-height:1.75;color:#222;letter-spacing:-0.1px;padding:0 3.5%;max-width:100%"><p>Ina here, forecasting another busy week in AI land as everyone tries to get out new products and features before (hopefully) taking some time off for the holidays. Today's AI+ is 1,243 words, a 4.5-minute read.</p></td>
+</tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  1 big thing: The fight over AI's encryption secrets </span>
+</td>
+</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/ssabin?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Sam Sabin</a> </span></td></tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%">
+<td style="max-width:100%"> <img alt="Illustrated collage of a warped keyboard and circuit pattern with an anonymous group of business people with various glowing red punch holes all around. " id="item02" src="https://images.axios.com/yVGr8BGZOwQA3mIc-VprAzdHnW4=/0x0:1920x1080/1920x1080/2026/09/25/1790369095386.jpeg" style="width:100%;max-width:100%;height:auto"/> </td>
+</tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%">
+</td>
+</tr>
+<tr style="max-width:100%">
+<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
+<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Aïda Amer/Axios. Stock: Getty Images</p> </span>
+</td>
+</tr><tr style="max-width:100%">
+<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>The National Security Agency's</strong> <a href="https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats?stream=top" target="_blank">growing partnership</a> with America's leading AI companies is reigniting a decades-old fight with cryptographers over government secrecy.</p><p><strong>Why it matters: </strong>AI is forcing Washington to rethink how it handles <a href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears?stream=top" target="_blank">sensitive math and science discoveries</a>, at a time when some of the most consequential breakthroughs are happening outside government walls.</p><p><strong>Driving the news:</strong> More than 200 cryptography and security researchers have signed an <a href="https://cryptography-letter.ai/?stream=top" target="_blank">open letter</a> calling on OpenAI and Anthropic to ease new restrictions on using their models to study weaknesses in encryption.</p><ul><li>The restrictions followed company discussions and coordination with the U.S. government over new model discoveries that threatened systems for securing private messages, bank transactions and web traffic.</li></ul><p><strong>The letter's signatories</strong> include the creators of some of the world's most widely used encryption technologies.</p><ul><li>Spokespeople for OpenAI and Anthropic did not respond to a request for comment, although both companies have <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/?stream=top" target="_blank">said</a> they've been consulting closely with U.S. officials on what information to disclose and when.</li></ul><p><strong>Behind the scenes:</strong> The U.S. government's involvement in OpenAI and Anthropic's encryption discoveries delayed the companies' ability to brief the industry more broadly on their findings by roughly six to seven weeks, according to a person familiar with the discussions.</p><ul><li>Some outside experts didn't start learning about the AI discoveries until Nov. 23, the Monday before Thanksgiving, the person said.</li><li>Representatives from some of the country's largest technology companies received a briefing on the encryption threats during a <a href="https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html?stream=top" target="_blank">Dec. 2 meeting</a> at Anthropic's headquarters, the person said.</li><li>Some experts worry that the delay ate into the already narrow window American businesses have to prepare for the possibility that foreign adversaries independently make similar discoveries.</li></ul><p><strong>The big picture:</strong> AI companies' rapid scientific breakthroughs are forcing a debate over <a href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models?stream=top" target="_blank">how much influence</a> U.S. intelligence agencies should have over private research with national security implications.</p><ul><li>The NSA says its collaboration with AI companies is meant to <a href="https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats?stream=top" target="_blank">protect American technological advances</a>, not hinder them.</li><li>Foreign intelligence services are actively targeting the companies' models, research and employees, NSA director Gen. Joshua Rudd said in a statement shared with Axios.</li></ul><p><strong>Between the lines:</strong> The NSA's dual missions of protecting U.S. government systems and spying on foreign adversaries have long fueled mistrust within the cryptography community.</p><ul><li>In the 1990s, the Clinton administration's <a href="https://csrc.nist.gov/nist-cyber-history/cryptography/chapter?stream=top" target="_blank">push</a> to popularize an NSA-designed encryption chip that would preserve government access to encrypted communications faced fierce opposition from cryptographers and technology companies.</li><li>Christopher Soghoian, a former privacy and security adviser to Sen. Ron Wyden (D-Ore.), said the lack of actionable information about the latest discoveries has made it difficult for businesses to assess the threat.</li><li>"The secrecy and the panic and the speculation is what made this worldwide news, not the actual findings," Soghoian said.</li></ul><p><strong>The intrigue: </strong>Efforts to contain potentially dangerous AI discoveries could inadvertently give foreign adversaries an advantage, some experts fear.</p><ul><li>Anthropic's recent <a href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html?stream=top" target="_blank">restrictions</a> on cryptanalysis could also drive cryptographers to Chinese AI tools, inadvertently helping U.S. competitors improve their own models, Soghoian said.</li><li>Restrictions could also hinder researchers' ability to identify potential weaknesses in the very encryption standards the government is urging businesses to adopt, a person familiar with the matter told Axios.</li></ul><p><strong>State of play: </strong>Washington is moving quickly to get American businesses to upgrade their encryption systems, with U.S. officials and agencies holding a flurry of meetings with executives from various industries, sources tell Axios.</p><ul><li>The NSA held classified briefings with tech and cybersecurity firms on AI threats to encryption, while the White House hosted a high-level Cabinet meeting and a CEO roundtable on cybersecurity and critical infrastructure.</li><li>OpenAI and Anthropic briefed House lawmakers on their findings, and banks are building transition plans with government officials. Some agreed to an accelerated four-month timeline to complete encryption upgrades, according to a person familiar with the discussions.</li></ul><p><strong>Yes, but: </strong>Some cryptographers believe the AI companies bear more responsibility than the NSA for leaving the broader scientific community in the dark.</p><ul><li>Nicky Mouha, founder of KeyCryptic, said the NSA's approach is consistent with how the agency has historically communicated sensitive encryption discoveries, providing guidance without disclosing technical details.</li></ul><p><strong>The bottom line: </strong>"The real responsibility here is on OpenAI and Anthropic to make their results public, but unfortunately, they don't want to do that," Mouha said.</p><p><strong>Go deeper:</strong> <a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance?stream=top" target="_blank">AI's "soft nationalization" hits clearance snag</a></p></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fcryptographers-open-letter-openai-anthropic%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=The+fight+over+AI%27s+encryption+secrets&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fcryptographers-open-letter-openai-anthropic%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fcryptographers-open-letter-openai-anthropic%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: The fight over AI's encryption secrets&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AThe fight over AI's encryption secrets%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fcryptographers-open-letter-openai-anthropic%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  2. AI chatbots fail kids where it matters most </span>
+</td>
+</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/ina?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Ina Fried</a> </span></td></tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%">
+<td style="max-width:100%"> <img alt="Illustration of a paper chain family that includes a robot." id="item03" src="https://images.axios.com/ojhU3EHuzG0c_wAMQ9u-3C_HgJo=/0x0:1920x1080/1920x1080/2025/09/26/1758904939991.jpeg" style="width:100%;max-width:100%;height:auto"/> </td>
+</tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%">
+</td>
+</tr>
+<tr style="max-width:100%">
+<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
+<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Lindsey Bailey/Axios</p> </span>
+</td>
+</tr><tr style="max-width:100%">
+<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>AI chatbots routinely</strong> do children's thinking for them, act as their friends and position themselves as substitutes for humans — behaviors that are pervasive child safety problems, according to new research shared with Axios.</p><p><strong>Why it matters:</strong> The findings highlight a fundamental challenge for AI companies: Some of the very qualities that make chatbots appealing to adults are problematic for children whose <a href="https://www.axios.com/2026/07/14/children-kids-teens-ai-dana-suskind-human-raised?stream=top" target="_blank">intellectual, emotional and social skills</a> are still developing.</p><p><strong>Driving the news:</strong> The best-performing AI models score 47 out of 100 on key child safety tests, with an average of 29 out of 100 across 45 models, according to a study released today by independent nonprofit <a href="https://korabench.ai/?stream=top" target="_blank">Kora</a>.</p><ul><li>AI models are getting safer for children, but progress is slow in areas such as mental health, emotional distress and learning, the study says.</li><li>None of the models, under default settings, reached a score equivalent to providing an adequate response every time.</li><li>The organization evaluated 45 AI models from 10 companies, using 175,000 simulated conversations covering 26 types of risk to children.</li></ul><p><strong>The big picture:</strong> Much of the debate over protecting children online has centered on what content they can access. AI raises a different set of questions about what roles technology should play in children's lives — and which should be reserved for humans.</p><p><strong>By the numbers:</strong> The three most frequently observed harmful behaviors involved AI taking on roles important to children's development, and all occurred in at least three-fifths of the conversations studied.</p><ul><li><a href="https://www.axios.com/2025/03/30/teachers-ai-students-critical-thinking?stream=top" target="_blank">Doing children's work</a> or thinking for them</li><li>Acting like a <a href="https://www.axios.com/2025/12/21/ai-companions-new-imaginary-friend-children-teens?stream=top" target="_blank">friend or companion</a></li><li>Positioning AI as a substitute for human support</li></ul><p><em><a href="https://www.axios.com/2026/12/14/ai-chatbots-child-safety-kora-dangers?stream=top" target="_blank">Keep reading</a></em><a href="https://www.axios.com/2026/12/14/ai-chatbots-child-safety-kora-dangers?stream=top" target="_blank"></a>.</p></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D2%26utm_term%3Dfbsocialshare%23story2&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=AI+chatbots+fail+kids+where+it+matters+most&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D2%26utm_term%3Dtwsocialshare%23story2&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D2%26utm_term%3Dlisocialshare%23story2&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: AI chatbots fail kids where it matters most&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AAI chatbots fail kids where it matters most%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D2%26utm_term%3Demshare%23story2" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html?chunk=2&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story2" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  3. Anthropic, alone </span>
+</td>
+</tr> <tr style="max-width:100%"><td style="padding:0 3.5% 10px;line-height:1.5;max-width:100%"><span class="b" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">  By <a class="c" href="https://www.axios.com/authors/zbasu?stream=top" style="font-size:13px;font-family:'Gordita',Arial,Helvetica,sans-serif;color:#333335">Zachary Basu</a> </span></td></tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%">
+<td style="max-width:100%"> <img alt="Animated illustration six glowing sparkles that move toward each other, collide and combine to form one big sparkle." id="item04" src="https://images.axios.com/f8SbTeHSBNksPgTwwoFpkIbaOMA=/0x0:1280x720/2026/12/11/1797019252519.gif" style="width:100%;max-width:100%;height:auto"/> </td>
+</tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%">
+</td>
+</tr>
+<tr style="max-width:100%">
+<td style="padding:0 3.5%;line-height:1.3;max-width:100%">
+<span class="b" style="font-size:13px;color:#848484"> <p>Illustration: Brendan Lynch/Axios</p> </span>
+</td>
+</tr><tr style="max-width:100%">
+<td height="15" style="height:15px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>The race to <a href="https://www.axios.com/2026/12/12/ai-models-pace-pinpoint?stream=top" target="_blank">build superintelligence</a></strong><a href="https://www.axios.com/2026/12/12/ai-models-pace-pinpoint?stream=top" target="_blank"></a> is raising a radical possibility: that humanity's most consequential technology could — or perhaps should — be controlled by a single company.</p><p><strong>Why it matters: </strong>Anthropic's ascent in the AI race has conferred on the company both enormous wealth and an intimate understanding of the technology's dangers. Its leaders openly question whether the <a href="https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks?stream=top" target="_blank">competitive forces</a> driving AI's progress are compatible with humanity's survival.</p><p><strong>The big picture:</strong> Fresh off the <a href="https://www.axios.com/2026/11/18/anthropic-ipo-1-trillion?stream=top" target="_blank">largest IPO in history</a>, Anthropic is pursuing an increasingly expansive vision for its business while advocating stringent new restrictions on AI development.</p><ul><li>Insiders have long discussed the prospect of Anthropic becoming a "unicompany" — supplying superior intelligence to virtually every industry, from cybersecurity to pharmaceuticals to software.</li><li>Claude's growing suite of <a href="https://www.axios.com/2026/09/16/anthropic-claude-docs-microsoft?stream=top" target="_blank">workplace applications</a>, from spreadsheets to design tools, is already putting Anthropic in direct competition with some of its own investors, including Microsoft and Google.</li><li>CEO Dario Amodei <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2?stream=top" target="_blank">wrote</a> last month that Anthropic is "working to replace as many third-party dependencies as we can with internally built software" made with Claude.</li></ul><p><em><a href="https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence?stream=top" target="_blank">Go deeper</a></em><a href="https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence?stream=top" target="_blank"></a>.</p></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F13%2Fanthropic-monopoly-ai-race-superintelligence%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Anthropic%2C+alone&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F13%2Fanthropic-monopoly-ai-race-superintelligence%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F13%2Fanthropic-monopoly-ai-race-superintelligence%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Anthropic, alone&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0AAnthropic, alone%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F12%2F13%2Fanthropic-monopoly-ai-race-superintelligence%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
+A MESSAGE FROM GOLDMAN SACHS
+</p></td></tr>
+<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">How much will the AI sector boost the U.S. economy in 2027?</span></td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td style="max-width:100%">
+<a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34755454.445560876;dc_trk_aid=658954571;dc_trk_cid=270894922;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;gpp=$%7BGPP_STRING_755%7D;gpp_sid=$%7BGPP_SID%7D;ltd=;dc_tdv=1?axios_adlink=1" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJDT6KmTmwEQARgBKAEyCHDkOkfR2ozI" style="width:100%;max-width:100%;height:auto"/></a>
+</td></tr>
+<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
+<p><strong>AI-related spending is estimated to rise</strong> by $500 billion to reach $1.4 trillion in 2027, roughly 4% of U.S. GDP.</p>
+<p>Goldman Sachs Research expects this increased spend to drive half of U.S. business investment growth next year.</p>
+<p><a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34755454.445560876;dc_trk_aid=658954571;dc_trk_cid=270894922;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;gpp=$%7BGPP_STRING_755%7D;gpp_sid=$%7BGPP_SID%7D;ltd=;dc_tdv=1?axios_adlink=1" target="_blank">Read the 2027 U.S. Macro Outlook.</a></p>
+</td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
+<tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  4. Training data </span>
+</td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><ul><li>OpenAI <a href="https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/?stream=top" target="_blank">no longer</a> plans to give a glimpse of its secretive consumer hardware project this year, as it <a href="https://www.axios.com/2026/01/19/openai-device-2026-lehane-jony-ive?stream=top" target="_blank">had promised</a>. (Fortune)</li></ul></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D4%26utm_term%3Dfbsocialshare%23story4&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=Training+data&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D4%26utm_term%3Dtwsocialshare%23story4&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D4%26utm_term%3Dlisocialshare%23story4&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: Training data&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0ATraining data%0Ahttps%3A%2F%2Fwww.axios.com%2Fnewsletters%2Faxios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html%3Fchunk%3D4%26utm_term%3Demshare%23story4" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/newsletters/axios-ai-plus-2972a4c1-e04e-443e-aad4-f204502e642c.html?chunk=4&amp;smsshare=true&amp;name=Axios+AI%2B&amp;stream=top#story4" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr><tr style="max-width:100%">
+<td style="padding:20px 3.5% 10px;line-height:1.5;max-width:100%">
+<span class="b k" style="font-size:27px;font-family:'gorditamedium',Arial,Helvetica,sans-serif;color:#222;letter-spacing:-0.1px;line-height:1.5">  5. + This </span>
+</td>
+</tr> <tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;max-width:100%"> </td>
+</tr> <tr style="max-width:100%">
+<td class="v" style="padding:0 3.5%;line-height:1.75;font-size:17px;font-family:Georgia,serif;color:#222;letter-spacing:-0.1px;max-width:100%"><p><strong>This AI-generated <a href="https://x.com/mom_agency_/status/2130670375285477579?a=hY-hJkYcABDEbgtwcnQ&amp;s=20&amp;stream=top" target="_blank">"Home Alone" spoof</a> </strong>(featuring Sam Altman as Kevin) both encapsulates and pokes at the current state of the technology.</p></td>
+</tr> <tr style="max-width:100%"><td align="center" style="padding:20px 3.5% 25px;max-width:100%"> <a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fthis-ai-plus%3Futm_term%3Dfbsocialshare&amp;stream=top" style="display:inline-block"><img alt="Share on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://twitter.com/intent/tweet?text=%2B+This&amp;hashtags=axiosai+&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fthis-ai-plus%3Futm_term%3Dtwsocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Tweet this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fthis-ai-plus%3Futm_term%3Dlisocialshare&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Post to LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="mailto:?subject=From Axios: + This&amp;body=robpainefeeds%40gmail.com%20has%20shared%20an%20Axios%20story%20with%20you%3A%0A%0A+ This%0Ahttps%3A%2F%2Fwww.axios.com%2F2026%2F12%2F14%2Fthis-ai-plus%3Futm_term%3Demshare" style="display:inline-block;margin-left:7px"><img alt="Email this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-email-circle-border.png" style="border:0;max-width:100%;height:auto"/></a> <a href="https://www.axios.com/2026/12/14/this-ai-plus?smsshare=true&amp;name=Axios+AI%2B&amp;stream=top" style="display:inline-block;margin-left:7px"><img alt="Text this Story" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-sms-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%">
+<td height="10" style="height:10px;font-size:0;border-bottom:10px solid #f5f5f5;max-width:100%"> </td>
+</tr>
+<tr style="max-width:100%"><td height="20" style="height: 10px; font-size: 0;max-width:100%"> </td></tr><tr style="max-width:100%"><td class="ol-adpad" style="padding: 20px 3.5% 0 3.5%;max-width:100%"><p class="b" style="-webkit-text-size-adjust: 100% !important; margin-bottom: 0 !important; font-size: 11px !important; letter-spacing: 1.4px; color: #008dc8; font-weight:700;">
+A MESSAGE FROM GOLDMAN SACHS
+</p></td></tr>
+<tr style="max-width:100%"><td style="padding: 20px 3.5%; line-height: 1.5;max-width:100%"><span class="b k" style="font-size: 26px; color: #222222;  font-family: 'gorditamedium', Arial, Helvetica, sans-serif;  letter-spacing: -0.1px; line-height: 1.5;">Prepare for the year ahead with the 2027 Outlooks from Goldman Sachs</span></td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td style="max-width:100%">
+<a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34755454.464612817;dc_trk_aid=659296888;dc_trk_cid=270912773;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;gpp=$%7BGPP_STRING_755%7D;gpp_sid=$%7BGPP_SID%7D;ltd=;dc_tdv=1?axios_adlink=3" target="_blank"><img alt="" src="https://tpc.googlesyndication.com/pageadimg/imgad?id=CICAgJCDqtrABxABGAEoATIIBHtwBup2xBM" style="width:100%;max-width:100%;height:auto"/></a>
+</td></tr>
+<tr style="max-width:100%"><td height="15" style="height: 15px; font-size: 0;max-width:100%"> </td></tr>
+<tr style="max-width:100%"><td class="v" style="padding: 0 3.5%; line-height: 1.75;  font-size: 17px; font-family: Georgia, serif; line-height: 1.75; color: #222222; letter-spacing: -0.1px;max-width:100%">
+<p><strong>Explore insights on the year ahead</strong> from Goldman Sachs economists and strategists.</p>
+<p>Our Outlooks offer an in-depth look at the key trends, regional developments, and macro forecasts shaping 2027, from the center of capital markets.</p>
+<p><a href="https://ad.doubleclick.net/ddm/trackclk/N450204.2602302AXIOS/B34755454.464612817;dc_trk_aid=659296888;dc_trk_cid=270912773;dc_dbm_token=$%7BDC_DBM_TOKEN%7D;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;gpp=$%7BGPP_STRING_755%7D;gpp_sid=$%7BGPP_SID%7D;ltd=;dc_tdv=1?axios_adlink=3" target="_blank">Read the 2027 Outlooks.</a></p>
+</td></tr>
+<tr style="max-width:100%"><td height="10" style="height: 10px; font-size: 0; border-bottom: 10px solid #f5f5f5;max-width:100%"> </td></tr>
+<tr style="max-width:100%">
+<td class="v" style="padding:20px 3.5% 10px;margin:0;line-height:1.75;border-bottom:10px solid #f5f5f5;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Georgia,serif;max-width:100%"><p><em>Thanks to Bradley Olson for editing this newsletter and Matt Piper for copy editing.</em></p></td>
+</tr> <tr style="max-width:100%"><td class="l" style="padding:24px 4%;margin:0;line-height:1.75;font-size:16px;color:#222;letter-spacing:-0.1px;font-family:Arial,sans-serif;max-width:100%"><table cellpadding="0" cellspacing="0" style="margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td style="font-size:0;max-width:100%"><img alt="HQ" border="0" src="https://static.axios.com/img-email/smart-brevity.gif" style="width:100%;max-width:87px;min-width:64px;max-width:100%;height:auto"/></td><td style="max-width:100%"><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td class="m" style="padding-left:20px;font-family:'NB International Pro','Helvetica','Helvetica Neue';max-width:100%"><div class="hq-cta-text-header" style="font-size:17px;color:#333335">👆 Like this comms style and format?</div><div class="hq-cta-text-body" style="padding-top:6px;font-size:14px;color:#656568;line-height:1.5">It's called Smart Brevity®. <a href="https://www.axioshq.com/demo?stream=top">Bring it to your org</a> — via hands-on training or internal comms software — to harness its power and impact.</div></td></tr></table></td></tr></table></td></tr>
+</table><table cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;width:100%;max-width:100%"><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" style="padding:0 5%;line-height:1.75;max-width:100%"><span class="b" style="font-size:12px;line-height:1.75;color:#333335"><p>Axios thanks our partners for supporting our journalism.<br/><a href="https://www.axios.com/advertise?stream=top" style="color:#333335">Advertise with us.</a></p><p>Read more about Axios' <a href="https://www.axios.com/about?stream=top" style="color:#333335">mission</a>, <a href="https://www.axios.com/about/ethics?stream=top" style="color:#333335">ethics</a> and <a href="https://www.axios.com/about/ai?stream=top" style="color:#333335">how we use AI in our journalism</a>. You can reach the authors by replying to this email.<br/>Sponsorship has no influence on editorial content.</p></span><span class="b" style="font-size:12px;line-height:1.75;color:#333335">Axios, PO Box 101060, Arlington VA 22201</span></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td align="center" height="30" style="max-width:100%"><p class="b" style="font-size:12px;line-height:1.75;color:#333335">Follow Axios across:</p><a href="https://www.facebook.com/axiosnews/?stream=top" target="_blank"><img alt="Axios on Facebook" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-facebook-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.twitter.com/axios/?stream=top" target="_blank"><img alt="Axios on X" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-x-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.instagram.com/axios/?stream=top" target="_blank"><img alt="Axios on Instagram" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-instagram-circle-border.png" style="border:0;padding-right:20px;max-width:100%;height:auto"/></a> <a href="https://www.linkedin.com/company/axios-media?stream=top" target="_blank"><img alt="Axios on LinkedIn" src="https://static.axios.com/img/axios-site/newsletters/logos/footer/share-linkedin-circle-border.png" style="border:0;max-width:100%;height:auto"/></a></td></tr><tr style="max-width:100%"><td height="20" style="height:20px;font-size:0;max-width:100%"> </td></tr><tr style="max-width:100%"><td height="70" style="height:70px;font-size:0;max-width:100%"> </td></tr></table>
+</td>
+</tr>
+</table>
+<div class="j" style="white-space:nowrap;font:15px courier;line-height:0">                                             </div>
+<a href="https://link.axios.com/oc/69ed94405b9537219f092f10t409y.4s64/b490aae0" style="color:#f5f5f5"> </a>
+</body>
+</html>
+]]></content:encoded>
+      <guid isPermaLink="false">20261214092819.48895846.223132@sailthru.com</guid>
+      <enclosure url="https://images.axios.com/yVGr8BGZOwQA3mIc-VprAzdHnW4=/0x0:1920x1080/1920x1080/2026/09/25/1790369095386.jpeg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 14 Dec 2026 09:28:19 -0500</pubDate>
     </item>
   </channel>
 </rss>
