@@ -1,50 +1,54 @@
 {
   "adits-substack": {
-    "etag": "W/\"f08ba-3yZ0b3Q6nRKfLvv5JHYvFVvXpuI\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-07T21:28:00+00:00",
-    "modified": null
+    "latest_post": "2026-10-24T21:14:25+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "ai-policy-perspectives": {
-    "etag": "W/\"cec55-sPpPxSX4TPqqHDri/cXHvb398hA\"",
+    "etag": "W/\"cec55-HkR7Mnt8SsD84ncWfbo+AKsGAeU\"",
     "fail_count": 0,
     "latest_post": "2026-12-16T12:48:34+00:00",
     "modified": null
   },
   "aidans-soupstack": {
-    "etag": "W/\"89bd2-JvPwm+kAY85aNb8F+0MaTZf1zLw\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-11-29T22:17:49+00:00",
-    "modified": null
+    "latest_post": "2026-10-15T13:19:49+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "amateur-amateur": {
-    "etag": "W/\"2a589-IZEinBhaZnEnjNNU+QNTKLL7mac\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-08-18T05:51:56+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "andy-masley": {
-    "etag": "W/\"154ca3-WkqmKt6vDbQlyRseLtirR+IlGhQ\"",
+    "etag": "W/\"154ca3-PLAf+c03e83DxS/dCatOTSx3auc\"",
     "fail_count": 0,
     "latest_post": "2026-12-14T13:47:40+00:00",
     "modified": null
   },
   "asimov-press": {
-    "etag": "W/\"13f3f4-d/rgZU4hvsF2DmSVeC/ay5gDO0g\"",
+    "etag": "W/\"13f3f4-zIquOAP+ErH2Psvf8r71TKgpIdE\"",
     "fail_count": 0,
     "latest_post": "2026-12-07T14:35:26+00:00",
     "modified": null
   },
   "asterisk-magazine": {
-    "etag": "W/\"ecabe-KfHFu7QByfUw5fdu8uUZ6lizmDo\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-16T17:55:16+00:00",
-    "modified": null
+    "latest_post": "2026-10-22T12:01:52+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "astral-codex-ten": {
-    "etag": "W/\"33403-hUaL9vvowMA57RMN/VHh9w/NwgU\"",
+    "etag": "W/\"30b2a-XusZSgv3bEQ2nZ+wFN48pl2x1+w\"",
     "fail_count": 0,
-    "latest_post": "2026-12-16T02:03:33+00:00",
+    "latest_post": "2026-12-17T01:58:39+00:00",
     "modified": null
   },
   "axios-ai-plus": {
@@ -52,52 +56,57 @@
     "latest_post": "2026-12-16T09:28:35-05:00"
   },
   "benthams-bulldog": {
-    "etag": "W/\"6d01e-6Jf1+Fkkkw2z3iCEdZtkBgX8ZFg\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-15T16:54:15+00:00",
-    "modified": null
+    "latest_post": "2026-10-24T15:30:44+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "big-iff-true": {
-    "etag": "W/\"ebb7e-wtaqFexsJIa3B0eGgjgeR43jt2k\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-15T12:02:56+00:00",
-    "modified": null
+    "latest_post": "2026-10-22T12:34:53+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "both-and": {
-    "etag": "W/\"1a937-0sbzzgDpoKPHauCgmjm7bbqYoeU\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-05-08T17:23:50+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "cartoons-hate-her": {
-    "etag": "W/\"32021-wHasrGyC8ptZyxsKWY6zhuUzLWM\"",
+    "etag": "W/\"32021-PHrtdKJkIdJx2BD3pFVlf+KIxy8\"",
     "fail_count": 0,
     "latest_post": "2026-12-15T12:00:48+00:00",
     "modified": null
   },
   "clear-eyed-ai": {
-    "etag": "W/\"1183f4-mNmegp7rw//b3U+l20Pa8YQ+zEM\"",
+    "etag": "W/\"1183f4-ni6CaDoRfcmX+aEq1HJsyJAt3X0\"",
     "fail_count": 0,
     "latest_post": "2026-08-28T03:10:37+00:00",
     "modified": null
   },
   "coefficient-giving-farm-animal-welfare": {
-    "etag": "W/\"8a56a-W4OsJyquc5gNYcmb5+C+Awt9i6g\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-04T20:07:28+00:00",
-    "modified": null
+    "latest_post": "2026-10-05T17:44:22+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "david-oks": {
-    "etag": "W/\"ec174-dvKzW1C+WTXmy90xg1iM1v2F8+M\"",
+    "etag": "W/\"ec174-RZqAdFqeM2XO6gabk9LgPVL5gCU\"",
     "fail_count": 0,
     "latest_post": "2026-07-09T19:18:42+00:00",
     "modified": null
   },
   "dylan-matthews": {
-    "etag": "W/\"15aaa-q43dhgdw8l4GCLJs2RNkvAf2msU\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-04-15T13:02:23+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "ea-forum-frontpage": {
     "etag": null,
@@ -106,70 +115,77 @@
     "modified": null
   },
   "exponential-view": {
-    "etag": "W/\"4de32-WU0WaTgI0eY/Kl01u6T1rtap0no\"",
+    "etag": "W/\"4de32-gocPoa3paCXW2CoMd0FwYdepnqk\"",
     "fail_count": 0,
     "latest_post": "2026-12-16T13:20:01+00:00",
     "modified": null
   },
   "forethought": {
-    "etag": "W/\"abfb1-H2lvJ4nJpgxTLDOWJHalLr0oAmE\"",
+    "etag": "W/\"abfb1-weuQGOthF560HBA5oCB3FACmL4M\"",
     "fail_count": 0,
     "latest_post": "2026-12-07T23:40:43+00:00",
     "modified": null
   },
   "from-matter": {
-    "etag": "W/\"3e458-qgnSUl3zmP86MXS9Tu4n3wAy1vo\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-07-16T04:58:41+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "going-awol": {
-    "etag": "W/\"8e2d9-ETRyfY2qs1TOamyWIu+or44nVkw\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-10T15:33:18+00:00",
-    "modified": null
+    "latest_post": "2026-09-26T16:11:26+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "good-bones": {
-    "etag": "W/\"2c84d-ZQUw4CujlCZs0CdQeJhdvAJ3Zw0\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-11T15:01:43+00:00",
-    "modified": null
+    "latest_post": "2026-10-23T14:03:45+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "hyperdimensional": {
-    "etag": "W/\"66ccf-44eta/i4xESwjBPt2kiMRgn+IcY\"",
+    "etag": "W/\"66ccf-hyyOwoqeI1EIy1UJazCaTRvJg4o\"",
     "fail_count": 0,
     "latest_post": "2026-12-14T21:30:44+00:00",
     "modified": null
   },
   "in-development-magazine": {
-    "etag": "W/\"ee73a-mKc6PCtuSymWDv86ozu74SACong\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-10T10:01:02+00:00",
-    "modified": null
+    "latest_post": "2026-10-22T09:00:50+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "jasmines-substack": {
-    "etag": "W/\"108670-DvskgtiY/DcijyeLtfu1S1iv8IU\"",
+    "etag": "W/\"108670-NfDVklU1ynHFk4+9o+joPClXu24\"",
     "fail_count": 0,
     "latest_post": "2026-10-07T15:00:42+00:00",
     "modified": null
   },
   "joe-carlsmiths-substack": {
-    "etag": "W/\"2bc986-Ntot9ugADKarmZsTOVlhGsUwR9k\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-04-09T17:16:30+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "kailer": {
-    "etag": "W/\"1b6c-r+v6aw7XYnCJRqm5MqleCGx1dUI\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-02-23T15:02:59+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "knowingless": {
-    "etag": "W/\"124c19-bbF421HUB+8r1OgmuOz2Ty0fsAk\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-10-30T20:42:43+00:00",
-    "modified": null
+    "latest_post": "2026-10-08T19:16:32+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "lesswrong-curated": {
     "etag": null,
@@ -178,27 +194,29 @@
     "modified": null
   },
   "marina-bolotnikova": {
-    "etag": "W/\"14f1c-mxO5DHMBxldUQE5ZOse9ji5dCpI\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-10-03T18:48:42+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "matts-five-points": {
-    "etag": "W/\"cfade-Ca9dkUKcFwQLFdFf4hUrk3rM9rA\"",
+    "etag": "W/\"cfade-7Vi5htAsdGjvmRJh8O6VO+a/eY0\"",
     "fail_count": 0,
     "latest_post": "2026-11-03T16:47:11+00:00",
     "modified": null
   },
   "more-than-meats-the-eye": {
-    "etag": "W/\"83bb0-EOsEcWDNiUhD/Zih4qGLsMUGmLo\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-11-20T13:15:05+00:00",
-    "modified": null
+    "latest_post": "2026-10-15T13:30:51+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "noahpinion": {
-    "etag": "W/\"f4dc6-Ws04CPTQr6gK7m/bfK8R309XGLU\"",
+    "etag": "W/\"ecc69-R8HeGx3BekDWSOT4tQTQWgMNLU0\"",
     "fail_count": 0,
-    "latest_post": "2026-12-15T09:12:05+00:00",
+    "latest_post": "2026-12-17T00:50:04+00:00",
     "modified": null
   },
   "politico-digital-future-daily": {
@@ -210,141 +228,158 @@
     "latest_post": "2026-12-14T15:01:41+00:00"
   },
   "regressiontothemeat": {
-    "etag": "W/\"56eb6-K+qpOE4lV9bOC/lJ9zh1b+8fRD8\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-11-25T16:17:14+00:00",
-    "modified": null
+    "latest_post": "2026-10-20T15:11:24+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "rising-tide": {
-    "etag": "W/\"848cb-Y+ntaPa3p5JB8nl4wCFzrNYvABU\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-14T15:30:55+00:00",
-    "modified": null
+    "latest_post": "2026-04-06T14:31:49+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "sandcastles": {
-    "etag": "W/\"119f79-P6dA7blcLrQSvcm0Hr4YWeyOi/U\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-11-04T15:54:42+00:00",
-    "modified": null
+    "latest_post": "2026-09-12T10:02:16+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "sashas-newsletter": {
-    "etag": "W/\"33b62-+lqvFStOUUzS7jF+GsnNt2/Im+8\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-08T18:39:48+00:00",
-    "modified": null
+    "latest_post": "2026-10-23T20:10:36+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "silver-bulletin": {
-    "etag": "W/\"6a7c1-pojWf0o29XuHBj3wFzlnBDqPRZE\"",
+    "etag": "W/\"6d906-lj9cypokKJgTipgVni9KBdWBJ8A\"",
     "fail_count": 0,
-    "latest_post": "2026-12-16T16:32:00+00:00",
+    "latest_post": "2026-12-17T00:26:07+00:00",
     "modified": null
   },
   "taj": {
-    "etag": "W/\"42cea-SMLUPa3ArfNmuHi5DM11FcGhxMA\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-11-22T18:16:11+00:00",
-    "modified": null
+    "latest_post": "2026-10-21T18:37:10+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "that-vast-variety": {
-    "etag": "W/\"6e38b-kUaUVlrcGpCWhg9hua5pXv6xUXA\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-04-19T22:09:44+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "the-argument": {
-    "etag": "W/\"607ce-ubziUTos+D6FbE378473WxsY5fQ\"",
+    "etag": "W/\"607ce-S9Qw+7tpSxXg6D/Vx5wvkTxP+Ns\"",
     "fail_count": 0,
     "latest_post": "2026-12-16T11:02:09+00:00",
     "modified": null
   },
   "the-counterfactual": {
-    "etag": "W/\"f8d19-PaCyUqc/QDkO+4VbfhqoJTxqqQc\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-11T07:08:10+00:00",
-    "modified": null
+    "latest_post": "2026-10-20T19:55:20+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "the-optimists-barn": {
-    "etag": "W/\"68c26-SsbLW/E6Xk9xqcIOHLeQy4k05fo\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-10-04T12:31:29+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "the-power-law": {
-    "etag": "W/\"9d1e1-vN5sja8gpNSk5qWVGTx0TXru6EY\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-08-31T16:43:42+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "the-simple-heart": {
-    "etag": "W/\"5c078-pRWe17hxQoGgLWIv8gnAFQHYSkA\"",
+    "etag": "W/\"5c078-R5L4u3PhuuDEJL818F5aXxDHUUo\"",
     "fail_count": 0,
     "latest_post": "2026-12-11T15:34:47+00:00",
     "modified": null
   },
   "the-urban-animal": {
-    "etag": "W/\"92ccc-4WyMN8O96bbnRtzVGwBjYIGunck\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-10T22:12:37+00:00",
-    "modified": null
+    "latest_post": "2026-06-12T19:01:09+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "the-vegan-strategist": {
-    "etag": "W/\"6164d-VfaRBEs3EzAh2SEsJWgSOyYPsZo\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-11-05T15:26:30+00:00",
-    "modified": null
+    "latest_post": "2026-10-21T13:10:27+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "the-works-in-progess-newsletter": {
-    "etag": "W/\"f7cab-dLLnlsymoLWB5lrijGKvkfEZSxI\"",
+    "etag": "W/\"f7cab-6k5DVXyUaBPPRpBptrvzvztnKik\"",
     "fail_count": 0,
     "latest_post": "2026-12-16T11:13:52+00:00",
     "modified": null
   },
   "thing-of-things": {
-    "etag": "W/\"61f3e-+6aYu6TSGcEFqMSaPaayuzsL0mY\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-16T16:01:59+00:00",
-    "modified": null
+    "latest_post": "2026-10-23T15:09:32+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "tzus-newsletter": {
-    "etag": "W/\"79d0-pPrWloYwrgoUd80F82dDW+D4TFU\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-08-15T03:19:13+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "understanding-ai": {
-    "etag": "W/\"99dd8-XEpxM293Hu+/SKneu41ozCEkpcY\"",
+    "etag": "W/\"99dd8-Gb9ILyuG9SErE5k9o7yWvn60j7w\"",
     "fail_count": 0,
     "latest_post": "2026-12-09T21:45:40+00:00",
     "modified": null
   },
   "united-states-of-exception": {
-    "etag": "W/\"aa124-dSPrdXfdoh1YtVtH/05IOEi9Y9Y\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-11-06T08:16:41+00:00",
-    "modified": null
+    "latest_post": "2026-06-13T14:51:05+00:00",
+    "modified": null,
+    "via_cache": true
   },
   "useful-fictions": {
-    "etag": "W/\"4cb9e-rBU52Vi6klfuMNO44fPwT2WTREY\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-07-23T19:35:52+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "vahid-baugher": {
-    "etag": "W/\"34480-SPKsa87na3RjrynCeAwub/F9nU4\"",
+    "etag": null,
     "fail_count": 0,
     "latest_post": "2026-09-14T08:14:16+00:00",
-    "modified": null
+    "modified": null,
+    "via_cache": true
   },
   "wharton-accountable-ai-forum": {
-    "etag": "W/\"1c252-9+le1MKEMkecHOOGPsNAKsGfDts\"",
+    "etag": "W/\"1c252-NdvwYwNE2BhgmE7CUCzZ0yHmo6k\"",
     "fail_count": 0,
     "latest_post": "2026-10-22T21:02:49+00:00",
     "modified": null
   },
   "wonder-and-aporia": {
-    "etag": "W/\"75380-PWIVQLskemDQCVi7toAVtyhomBE\"",
+    "etag": null,
     "fail_count": 0,
-    "latest_post": "2026-12-16T15:01:58+00:00",
-    "modified": null
+    "latest_post": "2026-10-22T18:22:42+00:00",
+    "modified": null,
+    "via_cache": true
   }
 }
