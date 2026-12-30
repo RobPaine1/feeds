@@ -10,13 +10,13 @@
     ]
   },
   "\"Cameron Peters, Vox\" <newsletter@vox.com>": {
-    "count": 49,
+    "count": 48,
     "subjects": [
-      "The Trump administration plans a public killing",
       "The rise and fall of a MAGA princess",
       "Trump is taking his midterms anger out on Ukraine",
       "Trump's plan to deport a member of Congress",
-      "How to lose a job in five days"
+      "How to lose a job in five days",
+      "Trump goes to war\u2026over a golf course"
     ]
   },
   "DeviantArt <noreply@deviantart.com>": {
@@ -66,6 +66,18 @@
     "count": 1,
     "subjects": [
       "Keep following the stories from the POLITICO Decoded Summit"
+    ]
+  },
+  "Google <no-reply@accounts.google.com>": {
+    "count": 1,
+    "subjects": [
+      "Security alert"
+    ]
+  },
+  "Google <no-reply@google.com>": {
+    "count": 1,
+    "subjects": [
+      "\u2705 Robpaine, finish setting up your Apple iPhone with Google"
     ]
   }
 }
